@@ -689,7 +689,7 @@
 | **Buscar Entidade**  | E | 12 | Este caso de uso permite ao Secretário buscar dados de uma entidade a partir de seu CNPJ. |
 | **Emitir Relatórios**  | H | 13 | Permite emitir relatórios referentes a Alunos, Professores e Entidades. |
 | **Emitir de Carteira de Filiado**  | H | 14 | Permite emissão de primeira ou segunda via da carteira de filiado(Professor ou Aluno). |
-| **Relatório de aniversariantes do mês**  | H | 15 | Permite a emissão de relatório do filiados que aniversariam no mês corrente. |
+| **Lista de aniversariantes do mês**  | H | 15 | Permite a emissão de relatório do filiados que aniversariam no mês corrente. |
 
 
 ## 3.2 Aplicações
@@ -702,8 +702,18 @@
 
 | **Cód. do Requisito** | **Descrição** |
 |-------------------|-----------------------|
-| E1-1 | O Sistema deve permitir ao Secretário inserir, buscar, editar e deletar Alunos. |
-| E2-1 | O Sistema deve permitir ao Secretário inserir, buscar, editar e deletar Professores. |
-| E3-1 | O Sistema deve permitir ao Secretário inserir, buscar, editar e deletar Entidades. |
+| E1-1 | O Sistema deve permitir ao Secretário inserir alunos a partir de dados cadastrais fornecidos por estes. |
+| E1-2 | O Sistema deve permitir ao Secretário selecionar em listas suspensas, um professor e uma entidade associados ao aluno. |
+| E1-3 | No ato do cadastro o sistema deve gerar o número de registro deste aluno na federação. |
+| E1-4 | Após o cadastro de novo aluno o Sistema deve emitir a carteira de filiado deste (Requisito E-11). |
+| E1-4 | Após o cadastro de novo aluno o Sistema deve emitir a carteira de filiado deste (Requisito E-11). |
+| E1-4 | Após o cadastro de novo aluno o Sistema deve emitir a carteira de filiado deste (Requisito E-11). |
+| E1-4 | Após o cadastro de novo aluno o Sistema deve emitir a carteira de filiado deste (Requisito E-11). |
+| E1-4 | Após o cadastro de novo aluno o Sistema deve emitir a carteira de filiado deste (Requisito E-11). |
+| E1-4 | Após o cadastro de novo aluno o Sistema deve emitir a carteira de filiado deste (Requisito E-11). |
+| E1-4 | Após o cadastro de novo aluno o Sistema deve emitir a carteira de filiado deste (Requisito E-11). |
+| E1-4 | Após o cadastro de novo aluno o Sistema deve emitir a carteira de filiado deste (Requisito E-11). |
+| E1-4 | Após o cadastro de novo aluno o Sistema deve emitir a carteira de filiado deste (Requisito E-11). |
+| E1-4 | Após o cadastro de novo aluno o Sistema deve emitir a carteira de filiado deste (Requisito E-11). |
 
 
