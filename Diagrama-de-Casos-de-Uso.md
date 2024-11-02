@@ -12,7 +12,7 @@
   </tr>
   <tr>
     <th align="left">Descrição</th>
-    <td>Registra dados do aluno no sistema</td>
+    <td>Registra dados do aluno no sistema.</td>
   </tr>
   <tr>
     <th align="left">Ator(es)</th>
@@ -85,7 +85,7 @@
   </tr>
   <tr>
     <th align="left">Descrição</th>
-    <td>Pesquisa por alunos cadastrados no sistema</td>
+    <td>Pesquisa por alunos cadastrados no sistema.</td>
   </tr>
   <tr>
     <th align="left">Ator(es)</th>
@@ -152,7 +152,7 @@
   </tr>
   <tr>
     <th align="left">Descrição</th>
-    <td>Atualiza os dados pessoais de um aluno previamente cadastrado no sistema</td>
+    <td>Atualiza os dados pessoais de um aluno previamente cadastrado no sistema.</td>
   </tr>
   <tr>
     <th align="left">Ator(es)</th>
@@ -232,7 +232,7 @@
   </tr>
   <tr>
     <th align="left">Descrição</th>
-    <td>Registra um professor no sistema</td>
+    <td>Registra um professor no sistema.</td>
   </tr>
   <tr>
     <th align="left">Ator(es)</th>
@@ -316,7 +316,7 @@
   </tr>
   <tr>
     <th align="left">Descrição</th>
-    <td>Pesquisa por professores cadastrados no sistema</td>
+    <td>Pesquisa por professores cadastrados no sistema.</td>
   </tr>
   <tr>
     <th align="left">Ator(es)</th>
@@ -369,6 +369,86 @@
     <th align="left">Requisitos não-funcionais relacionados</th>
     <td> 
        E1-1. Performance<br/> 
+    </td>
+  </tr>
+</table>
+
+
+## 2.6 E6 – Atualizar Professor
+<table>
+  <tr>
+    <th align="left">Caso de Uso</th>
+    <td>E6 – Atualizar Professor</td>
+  </tr>
+  <tr>
+    <th align="left">Descrição</th>
+    <td>Atualiza os dados pessoais de um professor previamente cadastrado no sistema.</td>
+  </tr>
+  <tr>
+    <th align="left">Ator(es)</th>
+      <td>
+      Primário: Secretário<br/>
+      Secundário: Professor<br/>
+    </td>
+  </tr>
+  <tr>
+    <th align="left">Prioridade</th>
+    <td>Alta</td>
+  </tr>
+  <tr>
+    <th align="left">Risco</th>
+    <td>Baixo</td>
+  </tr>
+  <tr>
+    <th align="left">Pré-condições / Suposições </th>
+    <td>
+      1. O Secretário sabe o número de registro do Professor, ou sabe outras informações para que possa localizá-lo no sistema.<br/>
+      2. O Secretário está com o sistema iniciado na tela principal.<br/>
+    </td>
+  </tr>
+  <tr>
+    <th align="left">Trigger</th>
+    <td>Mudanças nos dados pessoais do Professor são notificados ao Secretário pelo mesmo.</td>
+  </tr>
+  <tr>
+    <th align="left">Fluxo de Eventos</th>
+    <td>
+      1. O Secretário seleciona a opção “Atualizar Professor” no sistema.<br/>
+      2. O Sistema exibe a tela de atualização de professores.<br/>
+      3. O Secretário fornece ao sistema o número de registro do Professor a ser atualizado.<br/>
+      4. O Sistema exibe os dados do Professor a ser atualizado.<br/>
+      5. O Secretário fornece os novos dados do Professor.<br/>
+      6. O Secretário seleciona a opção “Atualizar Dados”.<br/>
+      7. O Sistema confirma a atualização dos dados do Professor.<br/>
+    </td>
+  </tr>
+  <tr>
+    <th align="left">Fluxo Alternativo</th>
+    <td>
+      3.a. O Secretário não sabe o número de registro do Professor.<br/>
+      3.a.1 O Secretário seleciona a opção “Procurar Professor”.<br/>
+      3.a.2 O Sistema mostra a tela de busca de professores.<br/>
+      3.a.3 O Secretário fornece ao sistema os dados que ele já sabe sobre o professor.<br/>
+      3.a.4 O Secretário seleciona a opção “Buscar”.<br/>
+      3.a.5 De acordo com os dados fornecidos pelo Secretário, o sistema retorna uma lista de possíveis professores que o Secretário estava procurando.<br/>
+      3.a.6 O Secretário seleciona o Professor que está procurando.<br/>
+      6.a Dados inválidos foram fornecidos.<br/>
+      6.a.1 O Sistema informa que dados inválidos foram fornecidos e solicita que os mesmos sejam corrigidos.<br/>
+      6.a.2 Retorna para o passo 3.<br/>
+      6.b Dados obrigatórios não foram fornecidos.<br/>
+      6.b.1 O Sistema informa que dados obrigatórios não foram fornecidos e solicita que os mesmos sejam fornecidos.<br/>
+      6.b.2 Retorna para o passo 3.<br/>
+    </td>
+  </tr>
+  <tr>
+    <th align="left">Pós-condições</th>
+    <td> </td>
+  </tr>
+  <tr>
+    <th align="left">Requisitos não-funcionais relacionados</th>
+    <td> 
+       E1-1. Usabilidade<br/> 
+       E1-2. Confiabilidade<br/> 
     </td>
   </tr>
 </table>
