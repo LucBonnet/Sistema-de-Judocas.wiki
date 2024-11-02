@@ -524,3 +524,68 @@
 </table>
 
 
+## 2.8 E8 - Buscar Entidade
+<table>
+  <tr>
+    <th align="left">Caso de Uso</th>
+    <td>E8 - Buscar Entidade</td>
+  </tr>
+  <tr>
+    <th align="left">Descrição</th>
+    <td>Pesquisa por entidades cadastradas no sistema.</td>
+  </tr>
+  <tr>
+    <th align="left">Ator(es)</th>
+      <td>
+      Primário: Secretário<br/>
+    </td>
+  </tr>
+  <tr>
+    <th align="left">Prioridade</th>
+    <td>Alta</td>
+  </tr>
+  <tr>
+    <th align="left">Risco</th>
+    <td>Baixo</td>
+  </tr>
+  <tr>
+    <th align="left">Pré-condições / Suposições </th>
+    <td>
+      1. Já existem entidades cadastradas no sistema.<br/>
+      2. O secretário já sabe qual entidade vai buscar e algumas dados sobre ela.<br/>
+      3. O secretário está com o sistema iniciado na tela principal.<br/>
+    </td>
+  </tr>
+  <tr>
+    <th align="left">Trigger</th>
+    <td>O Secretário necessita dos dados de uma entidade; Atualização de entidade.</td>
+  </tr>
+  <tr>
+    <th align="left">Fluxo de Eventos</th>
+    <td>
+      1. O Secretário seleciona a opção “Pesquisar Entidades” no sistema.<br/>
+      2. O Sistema exibe a tela de busca de entidades.<br/>
+      3. O Secretário fornece ao sistema os dados que ele já sabe sobre a entidade.<br/>
+      4. O Secretário seleciona a opção “Buscar”.<br/>
+      5. De acordo com os dados fornecidos pelo Secretário, o sistema retorna uma lista de possíveis entidades que o Secretário estava procurando.<br/>
+    </td>
+  </tr>
+  <tr>
+    <th align="left">Fluxo Alternativo</th>
+    <td>
+      4.a O Sistema não encontrou nenhuma Entidade com os dados informados.<br/>
+      4.a.1 O Sistema informa que nenhuma Entidade foi encontrada com os dados fornecidos.<br/>
+      4.a.2 Retorna para o passo 2.<br/>
+    </td>
+  </tr>
+  <tr>
+    <th align="left">Pós-condições</th>
+    <td> </td>
+  </tr>
+  <tr>
+    <th align="left">Requisitos não-funcionais relacionados</th>
+    <td> 
+       E1-1. Performance<br/> 
+    </td>
+  </tr>
+</table>
