@@ -1,0 +1,2 @@
+# 1. INTRODUÇÃO
+O objetivo deste documento é fornecer uma visão geral dos testes a serem realizados para cada caso de uso. São identificadas condições de teste a partir da especificação de caso de uso.
