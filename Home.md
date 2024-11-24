@@ -1,3 +1,3 @@
 Sistema para Federação Piauiense de Judô
 
-![Sistema para Federação Piauiense de Judô - Sobre](https://github.com/LucBonnet/Sistema-de-Judocas/blob/master/icones/icon_32x32/FPIJ-splash.png)
+![FPIJ-splash](https://github.com/user-attachments/assets/73c601f1-1dc1-4197-a32e-8807a245c8ef)
