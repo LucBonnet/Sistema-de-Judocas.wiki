@@ -31,7 +31,7 @@ O objetivo deste documento é fornecer uma visão geral dos testes a serem reali
 
 **Cenário de teste:** 1 (Inserir dados válidos)
 
-**Descrição:** Inserir dados válidos para adicionar um Aluno
+**Descrição:** Inserir dados válidos ao adicionar um Aluno
 
 **Resultado esperado:** 
  - O Sistema confirma a filiação do Aluno 
@@ -46,7 +46,63 @@ O objetivo deste documento é fornecer uma visão geral dos testes a serem reali
     <td> 1 </td>
   </tr>
   <tr>
-    <th align="left">Dado x</th>
+    <th align="left">Nome</th>
+    <td> </td>
+  </tr>
+  <tr>
+    <th align="left">Registro CBJ</th>
+    <td> </td>
+  </tr>
+  <tr>
+    <th align="left">Email</th>
+    <td> </td>
+  </tr>
+  <tr>
+    <th align="left">RG:</th>
+    <td> </td>
+  </tr>
+  <tr>
+    <th align="left">Telefone 1</th>
+    <td> </td>
+  </tr>
+  <tr>
+    <th align="left">CPF</th>
+    <td> </td>
+  </tr>
+  <tr>
+    <th align="left">Data de Nascimento</th>
+    <td> </td>
+  </tr>
+  <tr>
+    <th align="left">Órgão Expedidor</th>
+    <td> </td>
+  </tr>
+  <tr>
+    <th align="left">Telefone 2</th>
+    <td> </td>
+  </tr>
+  <tr>
+    <th align="left">Rua</th>
+    <td> </td>
+  </tr>
+  <tr>
+    <th align="left">Bairro</th>
+    <td> </td>
+  </tr>
+  <tr>
+    <th align="left">Estado</th>
+    <td> </td>
+  </tr>
+  <tr>
+    <th align="left">Número</th>
+    <td> </td>
+  </tr>
+  <tr>
+    <th align="left">Cidade</th>
+    <td> </td>
+  </tr>
+  <tr>
+    <th align="left">CEP</th>
     <td> </td>
   </tr>
   <tr>
@@ -58,3 +114,206 @@ O objetivo deste documento é fornecer uma visão geral dos testes a serem reali
     <td> </td>
   </tr>
 </table>
+
+Print:
+
+
+
+
+
+
+
+
+
+**Cenário de teste:** 2 (Inserir dados inválidos)
+
+**Descrição:** Inserir dados inválidos ao adicionar um Aluno
+
+**Resultado esperado:** 
+ - O Sistema informa que dados inválidos foram fornecidos
+ - O Sistema solicita que os dados sejam corrijidos.
+
+**Resultado obtido:** 
+
+<table>
+  <tr>
+    <th align="left">Id Cenário</th>
+    <td> 2 </td>
+  </tr>
+  <tr>
+    <th align="left">Nome</th>
+    <td> </td>
+  </tr>
+  <tr>
+    <th align="left">Registro CBJ</th>
+    <td> </td>
+  </tr>
+  <tr>
+    <th align="left">Email</th>
+    <td> </td>
+  </tr>
+  <tr>
+    <th align="left">RG:</th>
+    <td> </td>
+  </tr>
+  <tr>
+    <th align="left">Telefone 1</th>
+    <td> </td>
+  </tr>
+  <tr>
+    <th align="left">CPF</th>
+    <td> </td>
+  </tr>
+  <tr>
+    <th align="left">Data de Nascimento</th>
+    <td> </td>
+  </tr>
+  <tr>
+    <th align="left">Órgão Expedidor</th>
+    <td> </td>
+  </tr>
+  <tr>
+    <th align="left">Telefone 2</th>
+    <td> </td>
+  </tr>
+  <tr>
+    <th align="left">Rua</th>
+    <td> </td>
+  </tr>
+  <tr>
+    <th align="left">Bairro</th>
+    <td> </td>
+  </tr>
+  <tr>
+    <th align="left">Estado</th>
+    <td> </td>
+  </tr>
+  <tr>
+    <th align="left">Número</th>
+    <td> </td>
+  </tr>
+  <tr>
+    <th align="left">Cidade</th>
+    <td> </td>
+  </tr>
+  <tr>
+    <th align="left">CEP</th>
+    <td> </td>
+  </tr>
+  <tr>
+    <th align="left">Resultado encontrado</th>
+    <td> </td>
+  </tr>
+  <tr>
+    <th align="left">Conclusão</th>
+    <td> </td>
+  </tr>
+</table>
+
+Print:
+
+
+
+
+
+
+
+
+
+
+**Cenário de teste:** 3 (Inserir dados insuficientes)
+
+**Descrição:** Inserir dados insuficientes ao adicionar um Aluno
+
+**Resultado esperado:** 
+ - O Sistema informa que dados obrigatórios não foram fornecidos
+ - O Sistema solicita que os dados sejam fornecidos.
+
+
+**Resultado obtido:** 
+
+<table>
+  <tr>
+    <th align="left">Id Cenário</th>
+    <td> 2 </td>
+  </tr>
+  <tr>
+    <th align="left">Nome</th>
+    <td> </td>
+  </tr>
+  <tr>
+    <th align="left">Registro CBJ</th>
+    <td> </td>
+  </tr>
+  <tr>
+    <th align="left">Email</th>
+    <td> </td>
+  </tr>
+  <tr>
+    <th align="left">RG:</th>
+    <td> </td>
+  </tr>
+  <tr>
+    <th align="left">Telefone 1</th>
+    <td> </td>
+  </tr>
+  <tr>
+    <th align="left">CPF</th>
+    <td> </td>
+  </tr>
+  <tr>
+    <th align="left">Data de Nascimento</th>
+    <td> </td>
+  </tr>
+  <tr>
+    <th align="left">Órgão Expedidor</th>
+    <td> </td>
+  </tr>
+  <tr>
+    <th align="left">Telefone 2</th>
+    <td> </td>
+  </tr>
+  <tr>
+    <th align="left">Rua</th>
+    <td> </td>
+  </tr>
+  <tr>
+    <th align="left">Bairro</th>
+    <td> </td>
+  </tr>
+  <tr>
+    <th align="left">Estado</th>
+    <td> </td>
+  </tr>
+  <tr>
+    <th align="left">Número</th>
+    <td> </td>
+  </tr>
+  <tr>
+    <th align="left">Cidade</th>
+    <td> </td>
+  </tr>
+  <tr>
+    <th align="left">CEP</th>
+    <td> </td>
+  </tr>
+  <tr>
+    <th align="left">Resultado encontrado</th>
+    <td> </td>
+  </tr>
+  <tr>
+    <th align="left">Conclusão</th>
+    <td> </td>
+  </tr>
+</table>
+
+Print:
+
+
+
+
+
+
+
+
+
