@@ -235,7 +235,7 @@ Print:
 <table>
   <tr>
     <th align="left">Id Cenário</th>
-    <td> 2 </td>
+    <td> 3 </td>
   </tr>
   <tr>
     <th align="left">Nome</th>
@@ -310,6 +310,103 @@ Print:
 Print:
 
 
+
+## E1 - Buscar Aluno
+
+### Tabela de Cenários:
+
+| Cenários | | |
+|--|--|--|
+| Cenário 1 | Fluxo principal | |
+| Cenário 2 | Fluxo principal | Fluxo Alternativo 1|
+
+
+### Tabela de Decisão:
+
+| Id Cenário | 1 | 2 |
+|--|--|--|
+| Selecionar Buscar Aluno | Sim | Sim |
+| Dados Válidos | Sim | Não | 
+| Dados Inválidos | Não | Sim | 
+| Pós-Condição | Retornar lista de Alunos | Informar nenhum aluno encontrado |
+
+**Objetivo:** Verificação da Busca de um Aluno
+
+### Procedimentos:
+ - O Secretário seleciona a opção “Pesquisar Aluno"
+
+### Testes:
+
+**Cenário de teste:** 1 (Inserir dados válidos)
+
+**Descrição:** Buscar um Aluno préviamente cadastrado
+
+**Resultado esperado:** 
+ - O Sistema retorna uma lista de alunos
+
+
+**Resultado obtido:** 
+
+<table>
+  <tr>
+    <th align="left">Id Cenário</th>
+    <td> 1 </td>
+  </tr>
+  <tr>
+    <th align="left">Nome</th>
+    <td> </td>
+  </tr>
+  <tr>
+    <th align="left">Registro FPIJ</th>
+    <td> </td>
+  </tr>
+  <tr>
+    <th align="left">Resultado encontrado</th>
+    <td> </td>
+  </tr>
+  <tr>
+    <th align="left">Conclusão</th>
+    <td> </td>
+  </tr>
+</table>
+
+Print:
+
+
+**Cenário de teste:** 2 (Inserir dados inválidos)
+
+**Descrição:** Buscar um Aluno que não foi cadastrado
+
+**Resultado esperado:** 
+ -  Sistema informa que nenhum aluno foi encontrado
+
+
+**Resultado obtido:** 
+
+<table>
+  <tr>
+    <th align="left">Id Cenário</th>
+    <td> 1 </td>
+  </tr>
+  <tr>
+    <th align="left">Nome</th>
+    <td> </td>
+  </tr>
+  <tr>
+    <th align="left">Registro FPIJ</th>
+    <td> </td>
+  </tr>
+  <tr>
+    <th align="left">Resultado encontrado</th>
+    <td> </td>
+  </tr>
+  <tr>
+    <th align="left">Conclusão</th>
+    <td> </td>
+  </tr>
+</table>
+
+Print:
 
 
 
