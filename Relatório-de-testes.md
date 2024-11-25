@@ -58,7 +58,7 @@ O objetivo deste documento é fornecer uma visão geral dos testes a serem reali
     <td> Andresp@gmail.com </td>
   </tr>
   <tr>
-    <th align="left">RG:</th>
+    <th align="left">RG</th>
     <td> 12.345.678-9 </td>
   </tr>
   <tr>
@@ -150,7 +150,7 @@ Print:
     <td> abc </td>
   </tr>
   <tr>
-    <th align="left">RG:</th>
+    <th align="left">RG</th>
     <td> afg </td>
   </tr>
   <tr>
@@ -248,7 +248,7 @@ Print:
     <td> </td>
   </tr>
   <tr>
-    <th align="left">RG:</th>
+    <th align="left">RG</th>
     <td> </td>
   </tr>
   <tr>
@@ -470,7 +470,7 @@ Print:
     <td> Andresp@gmail.com </td>
   </tr>
   <tr>
-    <th align="left">RG:</th>
+    <th align="left">RG</th>
     <td> 12.345.678-9 </td>
   </tr>
   <tr>
@@ -568,7 +568,7 @@ Print:
     <td> Andrepedrosp@gmail.com </td>
   </tr>
   <tr>
-    <th align="left">RG:</th>
+    <th align="left">RG</th>
     <td> 12.345.678-9 </td>
   </tr>
   <tr>
@@ -659,7 +659,7 @@ Print:
     <td> Andrepedrosp@gmail.com </td>
   </tr>
   <tr>
-    <th align="left">RG:</th>
+    <th align="left">RG</th>
     <td> 12.345.678-9 </td>
   </tr>
   <tr>
@@ -750,7 +750,7 @@ Print:
     <td> Andrepedrosp@gmail.com </td>
   </tr>
   <tr>
-    <th align="left">Novo RG:</th>
+    <th align="left">Novo RG</th>
     <td>  </td>
   </tr>
   <tr>
@@ -848,7 +848,7 @@ Print:
     <td> Andrepedrosp@gmail.com </td>
   </tr>
   <tr>
-    <th align="left"> RG:</th>
+    <th align="left"> RG</th>
     <td> 12.345.678-9 </td>
   </tr>
   <tr>
@@ -947,7 +947,7 @@ Print:
     <td> </td>
   </tr>
   <tr>
-    <th align="left">Novo RG:</th>
+    <th align="left">Novo RG</th>
     <td> </td>
   </tr>
   <tr>
@@ -1011,6 +1011,8 @@ Print:
 
 
 
+
+
 ## E4 - Adicionar Professor
 
 ### Tabela de Cenários:
@@ -1057,75 +1059,75 @@ Print:
 <table>
   <tr>
     <th align="left">Id Cenário</th>
-    <td> 1 </td>
+    <td>1</td>
   </tr>
   <tr>
     <th align="left">Nome</th>
-    <td> </td>
+    <td>João Silva</td>
   </tr>
   <tr>
     <th align="left">Registro CBJ</th>
-    <td> </td>
+    <td>2024/987654-SP</td>
   </tr>
   <tr>
     <th align="left">Email</th>
-    <td> </td>
+    <td>joao.silva@gmail.com</td>
   </tr>
   <tr>
     <th align="left">RG:</th>
-    <td> </td>
+    <td>98.765.432-1</td>
   </tr>
   <tr>
     <th align="left">Telefone 1</th>
-    <td> </td>
+    <td> 98765-4321 </td>
   </tr>
   <tr>
     <th align="left">CPF</th>
-    <td> </td>
+    <td>169.320.408-83</td>
   </tr>
   <tr>
     <th align="left">Data de Nascimento</th>
-    <td> </td>
+    <td>15 de jul de 1990</td>
   </tr>
   <tr>
     <th align="left">Órgão Expedidor</th>
-    <td> </td>
+    <td>CBJ</td>
   </tr>
   <tr>
     <th align="left">Telefone 2</th>
-    <td> </td>
+    <td>2345-6789</td>
   </tr>
   <tr>
     <th align="left">Rua</th>
-    <td> </td>
+    <td>Rua das Flores</td>
   </tr>
   <tr>
     <th align="left">Bairro</th>
-    <td> </td>
+    <td>Centro</td>
   </tr>
   <tr>
     <th align="left">Estado</th>
-    <td> </td>
+    <td>SP</td>
   </tr>
   <tr>
     <th align="left">Número</th>
-    <td> </td>
+    <td>123</td>
   </tr>
   <tr>
     <th align="left">Cidade</th>
-    <td> </td>
+    <td>São Paulo</td>
   </tr>
   <tr>
     <th align="left">CEP</th>
-    <td> </td>
+    <td>28492-576</td>
   </tr>
   <tr>
     <th align="left">Resultado encontrado</th>
-    <td> </td>
+    <td>Professor cadastrado com sucesso</td>
   </tr>
   <tr>
     <th align="left">Conclusão</th>
-    <td> </td>
+    <td>O sistema funcionou como deveria</td>
   </tr>
 </table>
 
@@ -1133,6 +1135,7 @@ Print:
 
 
 
+![cadastrar professor dados validos](https://github.com/user-attachments/assets/101504bc-a81b-4349-a7d2-5d4ebc98d070)
 
 
 
@@ -1156,7 +1159,7 @@ Print:
   </tr>
   <tr>
     <th align="left">Nome ao buscar filiado</th>
-    <td> </td>
+    <td> André Pedro</td>
   </tr>
   <tr>
     <th align="left">Registro FPIJ ao buscar filiado</th>
@@ -1224,15 +1227,18 @@ Print:
   </tr>
   <tr>
     <th align="left">Resultado encontrado</th>
-    <td> </td>
+    <td> Não é possivel realizar a busca por filiado, no lugar ele busca professores já cadastrados</td>
   </tr>
   <tr>
     <th align="left">Conclusão</th>
-    <td> </td>
+    <td> O sistema não funciona como deveria</td>
   </tr>
 </table>
 
 Print:
+
+
+![cadastrar professor dados validos filiado](https://github.com/user-attachments/assets/b1f38e7c-d3a1-427c-921f-9fd3717412ad)
 
 **Cenário de teste:** 3 (Inserir dados inválidos)
 
@@ -1252,76 +1258,77 @@ Print:
   </tr>
   <tr>
     <th align="left">Nome</th>
-    <td> </td>
+    <td> hg </td>
   </tr>
   <tr>
     <th align="left">Registro CBJ</th>
-    <td> </td>
+    <td> hgggd4</td>
   </tr>
   <tr>
     <th align="left">Email</th>
-    <td> </td>
+    <td> gdr</td>
   </tr>
   <tr>
     <th align="left">RG:</th>
-    <td> </td>
+    <td> re24</td>
   </tr>
   <tr>
     <th align="left">Telefone 1</th>
-    <td> </td>
+    <td> iu343</td>
   </tr>
   <tr>
     <th align="left">CPF</th>
-    <td> </td>
+    <td> fh3</td>
   </tr>
   <tr>
     <th align="left">Data de Nascimento</th>
-    <td> </td>
+    <td> ff24</td>
   </tr>
   <tr>
     <th align="left">Órgão Expedidor</th>
-    <td> </td>
+    <td> vc423</td>
   </tr>
   <tr>
     <th align="left">Telefone 2</th>
-    <td> </td>
+    <td> wad432</td>
   </tr>
   <tr>
     <th align="left">Rua</th>
-    <td> </td>
+    <td> we</td>
   </tr>
   <tr>
     <th align="left">Bairro</th>
-    <td> </td>
+    <td> saq3</td>
   </tr>
   <tr>
     <th align="left">Estado</th>
-    <td> </td>
+    <td> 3edwq</td>
   </tr>
   <tr>
     <th align="left">Número</th>
-    <td> </td>
+    <td> 3ew</td>
   </tr>
   <tr>
     <th align="left">Cidade</th>
-    <td> </td>
+    <td> wd333e2</td>
   </tr>
   <tr>
     <th align="left">CEP</th>
-    <td> </td>
+    <td> sd</td>
   </tr>
   <tr>
     <th align="left">Resultado encontrado</th>
-    <td> </td>
+    <td> Professor cadastrado com sucesso</td>
   </tr>
   <tr>
     <th align="left">Conclusão</th>
-    <td> </td>
+    <td> O sistema não funciona como deveria</td>
   </tr>
 </table>
 
 Print:
 
+![cadastrar professor dados invalidos ](https://github.com/user-attachments/assets/65d267e8-7338-4083-8a9e-86378d29149e)
 
 **Cenário de teste:** 4 (Inserir dados insuficientes)
 
@@ -1401,16 +1408,17 @@ Print:
   </tr>
   <tr>
     <th align="left">Resultado encontrado</th>
-    <td> </td>
+    <td> Professor cadastrado com sucesso</td>
   </tr>
   <tr>
     <th align="left">Conclusão</th>
-    <td> </td>
+    <td> O sistema não funciona como deveria</td>
   </tr>
 </table>
 
 Print:
 
+![cadastrar professor dados insuficientes](https://github.com/user-attachments/assets/505dba39-e4e3-486b-a989-0e6fb9471a22)
 
 **Cenário de teste:** 5 (Inserir dados inválidos pesquisando por filiado)
 
@@ -1429,7 +1437,7 @@ Print:
   </tr>
   <tr>
     <th align="left">Nome ao buscar filiado</th>
-    <td> </td>
+    <td> André Pedro </td>
   </tr>
   <tr>
     <th align="left">Registro FPIJ ao buscar filiado</th>
@@ -1497,15 +1505,18 @@ Print:
   </tr>
   <tr>
     <th align="left">Resultado encontrado</th>
-    <td> </td>
+    <td> Não é possivel realizar a busca por filiado, no lugar ele busca professores já cadastrados</td>
   </tr>
   <tr>
     <th align="left">Conclusão</th>
-    <td> </td>
+    <td> O sistema não funciona como deveria</td>
   </tr>
 </table>
 
 Print:
+
+
+![cadastrar professor dados validos filiado](https://github.com/user-attachments/assets/b1f38e7c-d3a1-427c-921f-9fd3717412ad)
 
 
 **Cenário de teste:** 6 (Inserir dados insuficientes pesquisando por filiado)
@@ -1525,7 +1536,7 @@ Print:
   </tr>
   <tr>
     <th align="left">Nome ao buscar filiado</th>
-    <td> </td>
+    <td> André Pedro</td>
   </tr>
   <tr>
     <th align="left">Registro FPIJ ao buscar filiado</th>
@@ -1593,15 +1604,18 @@ Print:
   </tr>
   <tr>
     <th align="left">Resultado encontrado</th>
-    <td> </td>
+    <td> Não é possivel realizar a busca por filiado, no lugar ele busca professores já cadastrados</td>
   </tr>
   <tr>
     <th align="left">Conclusão</th>
-    <td> </td>
+    <td> O sistema não funciona como deveria</td>
   </tr>
 </table>
 
 Print:
+
+
+![cadastrar professor dados validos filiado](https://github.com/user-attachments/assets/b1f38e7c-d3a1-427c-921f-9fd3717412ad)
 
 
 ## E5 - Buscar Professor
@@ -1647,7 +1661,7 @@ Print:
   </tr>
   <tr>
     <th align="left">Nome</th>
-    <td> </td>
+    <td> João Silva </td>
   </tr>
   <tr>
     <th align="left">Registro FPIJ</th>
@@ -1655,15 +1669,18 @@ Print:
   </tr>
   <tr>
     <th align="left">Resultado encontrado</th>
-    <td> </td>
+    <td> A busca retornou o aluno pesquisado </td>
   </tr>
   <tr>
     <th align="left">Conclusão</th>
-    <td> </td>
+    <td> O sistema funcionou como deveria</td>
   </tr>
 </table>
 
 Print:
+
+![buscar professor dados validos](https://github.com/user-attachments/assets/ca8881b3-a740-4ba4-9104-8014cdde03d0)
+
 
 
 **Cenário de teste:** 2 (Inserir dados inválidos)
@@ -1691,17 +1708,18 @@ Print:
   </tr>
   <tr>
     <th align="left">Resultado encontrado</th>
-    <td> </td>
+    <td> O sistema não retornou nada, mas não informou que não encontrou nenhum professor</td>
   </tr>
   <tr>
     <th align="left">Conclusão</th>
-    <td> </td>
+    <td> O sistema não funcionou como deveria</td>
   </tr>
 </table>
 
 Print:
 
 
+![buscar professor dados invalidos](https://github.com/user-attachments/assets/0d175de9-e4c0-432b-83c5-0385111f54da)
 
 
 
@@ -1712,11 +1730,11 @@ Print:
 | Cenários | | | |
 |--|--|--|--|
 | Cenário 1 | Fluxo principal | |
-| Cenário 2 | Fluxo principal | Fluxo Alternativo 1|
-| Cenário 3 | Fluxo principal | Fluxo Alternativo 2|
-| Cenário 4 | Fluxo principal | Fluxo Alternativo 3|
-| Cenário 5 | Fluxo principal | Fluxo Alternativo 1 | Fluxo Alternativo 2|
-| Cenário 6 | Fluxo principal | Fluxo Alternativo 1 | Fluxo Alternativo 3|
+| Cenário 2 | Fluxo principal | Fluxo Alternativo 1 |
+| Cenário 3 | Fluxo principal | Fluxo Alternativo 2 |
+| Cenário 4 | Fluxo principal | Fluxo Alternativo 3 |
+| Cenário 5 | Fluxo principal | Fluxo Alternativo 1 | Fluxo Alternativo 2 |
+| Cenário 6 | Fluxo principal | Fluxo Alternativo 1 | Fluxo Alternativo 3 |
 
 ### Tabela de Decisão:
 
@@ -1748,80 +1766,81 @@ Print:
 <table>
   <tr>
     <th align="left">Id Cenário</th>
-    <td> 1 </td>
+    <td>1</td>
   </tr>
   <tr>
-    <th align="left">Novo Nome</th>
-    <td> </td>
+    <th align="left">Nome</th>
+    <td>João Silva</td>
   </tr>
   <tr>
-    <th align="left">Novo Registro CBJ</th>
-    <td> </td>
+    <th align="left">Registro CBJ</th>
+    <td>2024/987654-SP</td>
   </tr>
   <tr>
-    <th align="left">Novo Email</th>
-    <td> </td>
+    <th align="left">Email</th>
+    <td>joao.silva@gmail.com</td>
   </tr>
   <tr>
-    <th align="left">Novo RG:</th>
-    <td> </td>
+    <th align="left">RG:</th>
+    <td>98.765.432-1</td>
   </tr>
   <tr>
-    <th align="left">Novo Telefone 1</th>
-    <td> </td>
+    <th align="left">Telefone 1</th>
+    <td> 98765-4321 </td>
   </tr>
   <tr>
-    <th align="left">Novo CPF</th>
-    <td> </td>
+    <th align="left">CPF</th>
+    <td>169.320.408-83</td>
   </tr>
   <tr>
-    <th align="left">Nova Data de Nascimento</th>
-    <td> </td>
+    <th align="left">Data de Nascimento</th>
+    <td>15 de jul de 1990</td>
   </tr>
   <tr>
-    <th align="left">Novo Órgão Expedidor</th>
-    <td> </td>
+    <th align="left">Órgão Expedidor</th>
+    <td>CBJ</td>
   </tr>
   <tr>
     <th align="left">Novo Telefone 2</th>
-    <td> </td>
+    <td>7564-7894</td>
   </tr>
   <tr>
     <th align="left">Nova Rua</th>
-    <td> </td>
+    <td>Rua das Framboesas</td>
   </tr>
   <tr>
-    <th align="left">Novo Bairro</th>
-    <td> </td>
+    <th align="left">Bairro</th>
+    <td>Centro</td>
   </tr>
   <tr>
-    <th align="left">Novo Estado</th>
-    <td> </td>
+    <th align="left">Estado</th>
+    <td>SP</td>
   </tr>
   <tr>
-    <th align="left">Novo Número</th>
-    <td> </td>
+    <th align="left">Número</th>
+    <td>123</td>
   </tr>
   <tr>
-    <th align="left">Nova Cidade</th>
-    <td> </td>
+    <th align="left">Cidade</th>
+    <td>São Paulo</td>
   </tr>
   <tr>
-    <th align="left">Novo CEP</th>
-    <td> </td>
+    <th align="left">CEP</th>
+    <td>28492-576</td>
   </tr>
   <tr>
     <th align="left">Resultado encontrado</th>
-    <td> </td>
+    <td>Professor atualizado com sucesso</td>
   </tr>
   <tr>
     <th align="left">Conclusão</th>
-    <td> </td>
+    <td>O sistema funcionou como deveria</td>
   </tr>
 </table>
 
 Print:
 
+![atualizar professor dados validos](https://github.com/user-attachments/assets/b7d67ef9-e72d-4c0a-9ff7-a7eccf9c6b4e)
 
 
 **Cenário de teste:** 2 (Inserir dados válidos pesquisando o Professor)
@@ -1840,83 +1859,87 @@ Print:
   </tr>
   <tr>
     <th align="left">Nome ao buscar Professor</th>
-    <td> </td>
+    <td> João Silva</td>
   </tr>
   <tr>
     <th align="left">Registro FPIJ ao buscar Professor</th>
     <td> </td>
   </tr>
   <tr>
-    <th align="left">Novo Nome</th>
-    <td> </td>
+    <th align="left">Nome</th>
+    <td>João Silva</td>
   </tr>
   <tr>
-    <th align="left">Novo Registro CBJ</th>
-    <td> </td>
+    <th align="left">Registro CBJ</th>
+    <td>2024/987654-SP</td>
   </tr>
   <tr>
-    <th align="left">Novo Email</th>
-    <td> </td>
+    <th align="left">Email</th>
+    <td>joao.silva@gmail.com</td>
   </tr>
   <tr>
-    <th align="left">Novo RG:</th>
-    <td> </td>
+    <th align="left">RG:</th>
+    <td>98.765.432-1</td>
   </tr>
   <tr>
-    <th align="left">Novo Telefone 1</th>
-    <td> </td>
+    <th align="left">Telefone 1</th>
+    <td> 98765-4321 </td>
   </tr>
   <tr>
-    <th align="left">Novo CPF</th>
-    <td> </td>
+    <th align="left">CPF</th>
+    <td>169.320.408-83</td>
   </tr>
   <tr>
     <th align="left">Nova Data de Nascimento</th>
-    <td> </td>
+    <td>15 de jul de 1989</td>
   </tr>
   <tr>
-    <th align="left">Novo Órgão Expedidor</th>
-    <td> </td>
+    <th align="left">Órgão Expedidor</th>
+    <td>CBJ</td>
   </tr>
   <tr>
-    <th align="left">Novo Telefone 2</th>
-    <td> </td>
+    <th align="left">Telefone 2</th>
+    <td>7564-7894</td>
   </tr>
   <tr>
-    <th align="left">Nova Rua</th>
-    <td> </td>
+    <th align="left">Rua</th>
+    <td>Rua das Framboesas</td>
   </tr>
   <tr>
-    <th align="left">Novo Bairro</th>
-    <td> </td>
+    <th align="left">Bairro</th>
+    <td>Centro</td>
   </tr>
   <tr>
-    <th align="left">Novo Estado</th>
-    <td> </td>
+    <th align="left">Estado</th>
+    <td>SP</td>
   </tr>
   <tr>
-    <th align="left">Novo Número</th>
-    <td> </td>
+    <th align="left">Número</th>
+    <td>123</td>
   </tr>
   <tr>
-    <th align="left">Nova Cidade</th>
-    <td> </td>
+    <th align="left">Cidade</th>
+    <td>São Paulo</td>
   </tr>
   <tr>
-    <th align="left">Novo CEP</th>
-    <td> </td>
+    <th align="left">CEP</th>
+    <td>28492-576</td>
   </tr>
   <tr>
     <th align="left">Resultado encontrado</th>
-    <td> </td>
+    <td> Professor atualizado com sucesso</td>
   </tr>
   <tr>
     <th align="left">Conclusão</th>
-    <td> </td>
+    <td>O sistema funcionou como deveria</td>
   </tr>
 </table>
 
 Print:
+
+
+![atualizar professor dados validos pesquisando professor](https://github.com/user-attachments/assets/05a989f2-1625-4700-843e-2be4663ae498)
+
 
 
 **Cenário de teste:** 3 (Inserir dados inválidos sem pesquisar o Professor)
@@ -1934,76 +1957,81 @@ Print:
     <td> 3 </td>
   </tr>
   <tr>
-    <th align="left">Novo Nome</th>
-    <td> </td>
+    <th align="left">Nome</th>
+    <td> hg </td>
   </tr>
   <tr>
-    <th align="left">Novo Registro CBJ</th>
-    <td> </td>
+    <th align="left">Registro CBJ</th>
+    <td> hgggd4</td>
   </tr>
   <tr>
-    <th align="left">Novo Email</th>
-    <td> </td>
+    <th align="left">Email</th>
+    <td> gdr</td>
   </tr>
   <tr>
-    <th align="left">Novo RG:</th>
-    <td> </td>
+    <th align="left">RG:</th>
+    <td> re24</td>
   </tr>
   <tr>
-    <th align="left">Novo Telefone 1</th>
-    <td> </td>
+    <th align="left">Telefone 1</th>
+    <td> iu343</td>
   </tr>
   <tr>
-    <th align="left">Novo CPF</th>
-    <td> </td>
+    <th align="left">CPF</th>
+    <td> fh3</td>
   </tr>
   <tr>
-    <th align="left">Nova Data de Nascimento</th>
-    <td> </td>
+    <th align="left"> Nova Data de Nascimento</th>
+    <td> 27 de nov de 2036 </td>
   </tr>
   <tr>
-    <th align="left">Novo Órgão Expedidor</th>
-    <td> </td>
+    <th align="left">Órgão Expedidor</th>
+    <td> vc423</td>
   </tr>
   <tr>
-    <th align="left">Novo Telefone 2</th>
-    <td> </td>
+    <th align="left">Telefone 2</th>
+    <td> wad432</td>
   </tr>
   <tr>
-    <th align="left">Nova Rua</th>
-    <td> </td>
+    <th align="left">Rua</th>
+    <td> we</td>
   </tr>
   <tr>
-    <th align="left">Novo Bairro</th>
-    <td> </td>
+    <th align="left">Bairro</th>
+    <td> saq3</td>
   </tr>
   <tr>
-    <th align="left">Novo Estado</th>
-    <td> </td>
+    <th align="left">Estado</th>
+    <td> 3edwq</td>
   </tr>
   <tr>
-    <th align="left">Novo Número</th>
-    <td> </td>
+    <th align="left">Número</th>
+    <td> 3ew</td>
   </tr>
   <tr>
-    <th align="left">Nova Cidade</th>
-    <td> </td>
+    <th align="left">Cidade</th>
+    <td> wd333e2</td>
   </tr>
   <tr>
-    <th align="left">Novo CEP</th>
-    <td> </td>
+    <th align="left">CEP</th>
+    <td> sd</td>
   </tr>
   <tr>
     <th align="left">Resultado encontrado</th>
-    <td> </td>
+    <td> Professor atualizado com sucesso</td>
   </tr>
   <tr>
     <th align="left">Conclusão</th>
-    <td> </td>
+    <td> O sistema não funciona como deveria</td>
   </tr>
 </table>
 
 Print:
+
+
+
+![atualizar professor dados invalidos pesquisando professor](https://github.com/user-attachments/assets/70a41ff3-8796-4875-9829-8c858c0e47b3)
+
 
 
 **Cenário de teste:** 4 (Inserir dados insuficientes sem pesquisar o Professor)
@@ -2021,76 +2049,78 @@ Print:
     <td> 4 </td>
   </tr>
   <tr>
-    <th align="left">Novo Nome</th>
-    <td> </td>
+    <th align="left">Nome</th>
+    <td> hg </td>
   </tr>
   <tr>
-    <th align="left">Novo Registro CBJ</th>
-    <td> </td>
+    <th align="left">Registro CBJ</th>
+    <td> hgggd4</td>
   </tr>
   <tr>
     <th align="left">Novo Email</th>
-    <td> </td>
+    <td>  </td>
   </tr>
   <tr>
     <th align="left">Novo RG:</th>
-    <td> </td>
+    <td>  </td>
   </tr>
   <tr>
-    <th align="left">Novo Telefone 1</th>
-    <td> </td>
+    <th align="left">Telefone 1</th>
+    <td> iu343</td>
   </tr>
   <tr>
     <th align="left">Novo CPF</th>
-    <td> </td>
+    <td>  </td>
   </tr>
   <tr>
-    <th align="left">Nova Data de Nascimento</th>
-    <td> </td>
+    <th align="left"> Nova Data de Nascimento</th>
+    <td> 27 de nov de 2036 </td>
   </tr>
   <tr>
     <th align="left">Novo Órgão Expedidor</th>
-    <td> </td>
+    <td>  </td>
   </tr>
   <tr>
-    <th align="left">Novo Telefone 2</th>
-    <td> </td>
+    <th align="left">Telefone 2</th>
+    <td> wad432</td>
   </tr>
   <tr>
-    <th align="left">Nova Rua</th>
-    <td> </td>
+    <th align="left">Rua</th>
+    <td> we</td>
   </tr>
   <tr>
-    <th align="left">Novo Bairro</th>
-    <td> </td>
+    <th align="left">Bairro</th>
+    <td> saq3</td>
   </tr>
   <tr>
-    <th align="left">Novo Estado</th>
-    <td> </td>
+    <th align="left">Estado</th>
+    <td> 3edwq</td>
   </tr>
   <tr>
-    <th align="left">Novo Número</th>
-    <td> </td>
+    <th align="left">Número</th>
+    <td> 3ew</td>
   </tr>
   <tr>
-    <th align="left">Nova Cidade</th>
-    <td> </td>
+    <th align="left">Cidade</th>
+    <td> wd333e2</td>
   </tr>
   <tr>
-    <th align="left">Novo CEP</th>
-    <td> </td>
+    <th align="left">CEP</th>
+    <td> sd</td>
   </tr>
   <tr>
     <th align="left">Resultado encontrado</th>
-    <td> </td>
+    <td> Professor atualizado com sucesso</td>
   </tr>
   <tr>
     <th align="left">Conclusão</th>
-    <td> </td>
+    <td> O sistema não funciona como deveria</td>
   </tr>
 </table>
 
 Print:
+
+![atualizar professor dados insuficientes pesquisando professor](https://github.com/user-attachments/assets/7115cf7e-6c6a-4f7c-928b-e8df92359838)
 
 
 **Cenário de teste:** 5 (Inserir dados inválidos pesquisando o Professor)
@@ -2109,85 +2139,86 @@ Print:
   </tr>
   <tr>
     <th align="left">Nome ao buscar Professor</th>
-    <td> </td>
+    <td> João Silva</td>
   </tr>
   <tr>
     <th align="left">Registro FPIJ ao buscar Professor</th>
     <td> </td>
   </tr>
   <tr>
-    <th align="left">Novo Nome</th>
-    <td> </td>
+    <th align="left">Nome</th>
+    <td>João Silva</td>
   </tr>
   <tr>
-    <th align="left">Novo Registro CBJ</th>
-    <td> </td>
+    <th align="left">Registro CBJ</th>
+    <td>2024/987654-SP</td>
   </tr>
   <tr>
-    <th align="left">Novo Email</th>
-    <td> </td>
+    <th align="left">Email</th>
+    <td>joao.silva@gmail.com</td>
   </tr>
   <tr>
     <th align="left">Novo RG:</th>
-    <td> </td>
+    <td>abc</td>
   </tr>
   <tr>
-    <th align="left">Novo Telefone 1</th>
-    <td> </td>
+    <th align="left">Telefone 1</th>
+    <td> 98765-4321 </td>
   </tr>
   <tr>
-    <th align="left">Novo CPF</th>
-    <td> </td>
+    <th align="left">CPF</th>
+    <td>169.320.408-83</td>
   </tr>
   <tr>
     <th align="left">Nova Data de Nascimento</th>
-    <td> </td>
+    <td>15 de jul de 1989</td>
   </tr>
   <tr>
-    <th align="left">Novo Órgão Expedidor</th>
-    <td> </td>
+    <th align="left">Órgão Expedidor</th>
+    <td>CBJ</td>
   </tr>
   <tr>
-    <th align="left">Novo Telefone 2</th>
-    <td> </td>
+    <th align="left">Telefone 2</th>
+    <td>7564-7894</td>
   </tr>
   <tr>
-    <th align="left">Nova Rua</th>
-    <td> </td>
+    <th align="left">Rua</th>
+    <td>Rua das Framboesas</td>
   </tr>
   <tr>
-    <th align="left">Novo Bairro</th>
-    <td> </td>
+    <th align="left">Bairro</th>
+    <td>Centro</td>
   </tr>
   <tr>
-    <th align="left">Novo Estado</th>
-    <td> </td>
+    <th align="left">Estado</th>
+    <td>SP</td>
   </tr>
   <tr>
-    <th align="left">Novo Número</th>
-    <td> </td>
+    <th align="left">Número</th>
+    <td>123</td>
   </tr>
   <tr>
-    <th align="left">Nova Cidade</th>
-    <td> </td>
+    <th align="left">Cidade</th>
+    <td>São Paulo</td>
   </tr>
   <tr>
-    <th align="left">Novo CEP</th>
-    <td> </td>
+    <th align="left">CEP</th>
+    <td>28492-576</td>
   </tr>
   <tr>
     <th align="left">Resultado encontrado</th>
-    <td> </td>
+    <td> Professor atualizado com sucesso</td>
   </tr>
   <tr>
     <th align="left">Conclusão</th>
-    <td> </td>
+    <td>O sistema não funcionou como deveria</td>
   </tr>
 </table>
 
 Print:
 
 
+![atualizar professor dados invalidos pesquisando professor1](https://github.com/user-attachments/assets/3ac4eb49-14b1-4373-b0b0-c5286b94adf4)
 
 
 
@@ -2208,31 +2239,31 @@ Print:
   </tr>
   <tr>
     <th align="left">Nome ao buscar Professor</th>
-    <td> </td>
+    <td> João Silva</td>
   </tr>
   <tr>
     <th align="left">Registro FPIJ ao buscar Professor</th>
     <td> </td>
   </tr>
   <tr>
-    <th align="left">Novo Nome</th>
-    <td> </td>
+    <th align="left">Nome</th>
+    <td>João Silva</td>
   </tr>
   <tr>
     <th align="left">Novo Registro CBJ</th>
     <td> </td>
   </tr>
   <tr>
-    <th align="left">Novo Email</th>
-    <td> </td>
+    <th align="left">Email</th>
+    <td>joao.silva@gmail.com</td>
   </tr>
   <tr>
     <th align="left">Novo RG:</th>
     <td> </td>
   </tr>
   <tr>
-    <th align="left">Novo Telefone 1</th>
-    <td> </td>
+    <th align="left">Telefone 1</th>
+    <td> 98765-4321 </td>
   </tr>
   <tr>
     <th align="left">Novo CPF</th>
@@ -2240,52 +2271,53 @@ Print:
   </tr>
   <tr>
     <th align="left">Nova Data de Nascimento</th>
-    <td> </td>
+    <td>15 de jul de 1989</td>
   </tr>
   <tr>
-    <th align="left">Novo Órgão Expedidor</th>
-    <td> </td>
+    <th align="left">Órgão Expedidor</th>
+    <td>CBJ</td>
   </tr>
   <tr>
-    <th align="left">Novo Telefone 2</th>
-    <td> </td>
+    <th align="left">Telefone 2</th>
+    <td>7564-7894</td>
   </tr>
   <tr>
-    <th align="left">Nova Rua</th>
-    <td> </td>
+    <th align="left">Rua</th>
+    <td>Rua das Framboesas</td>
   </tr>
   <tr>
-    <th align="left">Novo Bairro</th>
-    <td> </td>
+    <th align="left">Bairro</th>
+    <td>Centro</td>
   </tr>
   <tr>
-    <th align="left">Novo Estado</th>
-    <td> </td>
+    <th align="left">Estado</th>
+    <td>SP</td>
   </tr>
   <tr>
-    <th align="left">Novo Número</th>
-    <td> </td>
+    <th align="left">Número</th>
+    <td>123</td>
   </tr>
   <tr>
     <th align="left">Nova Cidade</th>
     <td> </td>
   </tr>
   <tr>
-    <th align="left">Novo CEP</th>
-    <td> </td>
+    <th align="left">CEP</th>
+    <td>28492-576</td>
   </tr>
   <tr>
     <th align="left">Resultado encontrado</th>
-    <td> </td>
+    <td> Professor atualizado com sucesso</td>
   </tr>
   <tr>
     <th align="left">Conclusão</th>
-    <td> </td>
+    <td>O sistema não funcionou como deveria</td>
   </tr>
 </table>
 
 Print:
 
+![atualizar professor dados insuficientes pesquisando professor1](https://github.com/user-attachments/assets/2b9be891-1184-434f-842b-46cbc27ba0a1)
 
 
 
