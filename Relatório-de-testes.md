@@ -361,7 +361,7 @@ Print:
   </tr>
   <tr>
     <th align="left">Resultado encontrado</th>
-    <td> A busca retornou o aluno pesquisado</td>
+    <td> A busca retornou o Aluno pesquisado</td>
   </tr>
   <tr>
     <th align="left">Conclusão</th>
@@ -398,7 +398,7 @@ Print:
   </tr>
   <tr>
     <th align="left">Resultado encontrado</th>
-    <td> O sistema não retornou nada, mas não informou que não encontrou nenhum aluno</td>
+    <td> O sistema não retornou nada, mas não informou que não encontrou nenhum Aluno</td>
   </tr>
   <tr>
     <th align="left">Conclusão</th>
@@ -2366,57 +2366,58 @@ Print:
   </tr>
   <tr>
     <th align="left">Entidade</th>
-    <td> </td>
+    <td> Empresa Fictícia LTDA</td>
   </tr>
   <tr>
     <th align="left">CNPJ</th>
-    <td> </td>
+    <td> 12.345.678/0001-90</td>
   </tr>
   <tr>
     <th align="left">Telefone 1</th>
-    <td> </td>
+    <td> 98765-4321</td>
   </tr>
   <tr>
     <th align="left">Telefone 2</th>
-    <td> </td>
+    <td> 2345-6789</td>
   </tr>
   <tr>
     <th align="left">Rua</th>
-    <td> </td>
+    <td> Rua dos Caquis</td>
   </tr>
   <tr>
     <th align="left">Bairro</th>
-    <td> </td>
+    <td> Norte</td>
   </tr>
   <tr>
     <th align="left">Estado</th>
-    <td> </td>
+    <td> São Paulo</td>
   </tr>
   <tr>
     <th align="left">Número</th>
-    <td> </td>
+    <td> 224</td>
   </tr>
   <tr>
     <th align="left">Cidade</th>
-    <td> </td>
+    <td> São Paulo</td>
   </tr>
   <tr>
     <th align="left">CEP</th>
-    <td> </td>
+    <td> 28492-576</td>
   </tr>
   <tr>
     <th align="left">Resultado encontrado</th>
-    <td> </td>
+    <td> Entidade cadastrada com sucesso</td>
   </tr>
   <tr>
     <th align="left">Conclusão</th>
-    <td> </td>
+    <td>O sistema funcionou como deveria </td>
   </tr>
 </table>
 
 Print:
 
 
+![cadastrar entidade dados validos](https://github.com/user-attachments/assets/0a931c5a-094f-4312-ac34-8f7cdd159bdf)
 
 
 
@@ -2441,59 +2442,57 @@ Print:
   </tr>
   <tr>
     <th align="left">Entidade</th>
-    <td> </td>
+    <td> 489465</td>
   </tr>
   <tr>
     <th align="left">CNPJ</th>
-    <td> </td>
+    <td> hjhj</td>
   </tr>
   <tr>
     <th align="left">Telefone 1</th>
-    <td> </td>
+    <td> jlj64</td>
   </tr>
   <tr>
     <th align="left">Telefone 2</th>
-    <td> </td>
+    <td> jl8olk5</td>
   </tr>
   <tr>
     <th align="left">Rua</th>
-    <td> </td>
+    <td> k</td>
   </tr>
   <tr>
     <th align="left">Bairro</th>
-    <td> </td>
+    <td>k </td>
   </tr>
   <tr>
     <th align="left">Estado</th>
-    <td> </td>
+    <td> k</td>
   </tr>
   <tr>
     <th align="left">Número</th>
-    <td> </td>
+    <td> trhyhy</td>
   </tr>
   <tr>
     <th align="left">Cidade</th>
-    <td> </td>
+    <td> kkkkkk</td>
   </tr>
   <tr>
     <th align="left">CEP</th>
-    <td> </td>
+    <td> kkkkkk</td>
   </tr>
   <tr>
     <th align="left">Resultado encontrado</th>
-    <td> </td>
+    <td> Entidade cadastrada com sucesso</td>
   </tr>
   <tr>
     <th align="left">Conclusão</th>
-    <td> </td>
+    <td> O sistema não funciona como deveria</td>
   </tr>
 </table>
 
 Print:
 
-
-
-
+![cadastrar entidade dados invalidos](https://github.com/user-attachments/assets/ee31051e-7b31-4a15-b616-c6b831460638)
 
 
 
@@ -2558,17 +2557,18 @@ Print:
   </tr>
   <tr>
     <th align="left">Resultado encontrado</th>
-    <td> </td>
+    <td> Entidade cadastrada com sucesso</td>
   </tr>
   <tr>
     <th align="left">Conclusão</th>
-    <td> </td>
+    <td> O sistema não funcionou como deveria</td>
   </tr>
 </table>
 
 Print:
 
 
+![cadastrar entidade dados insuficientes](https://github.com/user-attachments/assets/8efaf5c2-f9eb-4d4c-815a-9b8b920f3f4f)
 
 ## E8 - Buscar Entidade
 
@@ -2613,19 +2613,21 @@ Print:
   </tr>
   <tr>
     <th align="left">Nome</th>
-    <td> </td>
+    <td> Empresa Fictícia LTDA</td>
   </tr>
   <tr>
     <th align="left">Resultado encontrado</th>
-    <td> </td>
+    <td> O sistema retornou a Entidade pesquisada</td>
   </tr>
   <tr>
     <th align="left">Conclusão</th>
-    <td> </td>
+    <td> O sistema funcionou como deveria</td>
   </tr>
 </table>
 
 Print:
+
+![buscar entidade dados validos](https://github.com/user-attachments/assets/c028fdda-14dd-46c9-b43b-4671ff02c6c1)
 
 
 **Cenário de teste:** 2 (Inserir dados inválidos)
@@ -2645,15 +2647,15 @@ Print:
   </tr>
   <tr>
     <th align="left">Nome</th>
-    <td> </td>
+    <td> vivo </td>
   </tr>
   <tr>
     <th align="left">Resultado encontrado</th>
-    <td> </td>
+    <td> O sistema não retornou nada, mas não informou que não encontrou nenhuma Entidade</td>
   </tr>
   <tr>
     <th align="left">Conclusão</th>
-    <td> </td>
+    <td> O sistema não funcionou como deveria</td>
   </tr>
 </table>
 
@@ -2661,6 +2663,7 @@ Print:
 
 
 
+![buscar entidade dados invalidos](https://github.com/user-attachments/assets/eb93d23b-ba75-4848-97b6-8a4f6d2f8b59)
 
 
 ## E9 - Atualizar Entidade
@@ -2709,56 +2712,58 @@ Print:
   </tr>
   <tr>
     <th align="left">Nova Entidade</th>
-    <td> </td>
+    <td> Empresa LTDA</td>
   </tr>
   <tr>
-    <th align="left">Novo CNPJ</th>
-    <td> </td>
+    <th align="left">CNPJ</th>
+    <td> 12.345.678/0001-90</td>
   </tr>
   <tr>
-    <th align="left">Novo Telefone 1</th>
-    <td> </td>
+    <th align="left">Telefone 1</th>
+    <td> 98765-4321</td>
   </tr>
   <tr>
-    <th align="left">Novo Telefone 2</th>
-    <td> </td>
+    <th align="left">Telefone 2</th>
+    <td> 2345-6789</td>
   </tr>
   <tr>
-    <th align="left">Nova Rua</th>
-    <td> </td>
+    <th align="left">Rua</th>
+    <td> Rua dos Caquis</td>
   </tr>
   <tr>
-    <th align="left">Novo Bairro</th>
-    <td> </td>
+    <th align="left">Bairro</th>
+    <td> Norte</td>
   </tr>
   <tr>
-    <th align="left">Novo Estado</th>
-    <td> </td>
+    <th align="left">Estado</th>
+    <td> São Paulo</td>
   </tr>
   <tr>
-    <th align="left">Novo Número</th>
-    <td> </td>
+    <th align="left">Número</th>
+    <td> 224</td>
   </tr>
   <tr>
-    <th align="left">Nova Cidade</th>
-    <td> </td>
+    <th align="left">Cidade</th>
+    <td> São Paulo</td>
   </tr>
   <tr>
-    <th align="left">Novo CEP</th>
-    <td> </td>
+    <th align="left">CEP</th>
+    <td> 28492-576</td>
   </tr>
   <tr>
     <th align="left">Resultado encontrado</th>
-    <td> </td>
+    <td> Entidade alterada com sucesso</td>
   </tr>
   <tr>
     <th align="left">Conclusão</th>
-    <td> </td>
+    <td>O sistema funcionou como deveria </td>
   </tr>
 </table>
 
 Print:
 
+
+![atualizar entidade dados validos](https://github.com/user-attachments/assets/ffe01555-6015-4ef4-b92e-6e2a80e84924)
 
 
 **Cenário de teste:** 2 (Inserir dados válidos pesquisando a Entidade)
@@ -2777,60 +2782,61 @@ Print:
   </tr>
   <tr>
     <th align="left">Nome ao pesquisar a Entidade</th>
-    <td> </td>
+    <td> Empresa LTDA</td>
   </tr>
   <tr>
-    <th align="left">Nova Entidade</th>
-    <td> </td>
+    <th align="left">Entidade</th>
+    <td> Empresa LTDA</td>
   </tr>
   <tr>
-    <th align="left">Novo CNPJ</th>
-    <td> </td>
+    <th align="left">CNPJ</th>
+    <td> 12.345.678/0001-90</td>
   </tr>
   <tr>
-    <th align="left">Novo Telefone 1</th>
-    <td> </td>
+    <th align="left">Telefone 1</th>
+    <td> 98765-4321</td>
   </tr>
   <tr>
-    <th align="left">Novo Telefone 2</th>
-    <td> </td>
+    <th align="left">Telefone 2</th>
+    <td> 2345-6789</td>
   </tr>
   <tr>
     <th align="left">Nova Rua</th>
-    <td> </td>
+    <td> Rua dos Palmitos</td>
   </tr>
   <tr>
     <th align="left">Novo Bairro</th>
-    <td> </td>
+    <td> Centro</td>
   </tr>
   <tr>
-    <th align="left">Novo Estado</th>
-    <td> </td>
+    <th align="left">Estado</th>
+    <td> São Paulo</td>
   </tr>
   <tr>
-    <th align="left">Novo Número</th>
-    <td> </td>
+    <th align="left">Número</th>
+    <td> 224</td>
   </tr>
   <tr>
-    <th align="left">Nova Cidade</th>
-    <td> </td>
+    <th align="left">Cidade</th>
+    <td> São Paulo</td>
   </tr>
   <tr>
-    <th align="left">Novo CEP</th>
-    <td> </td>
+    <th align="left">CEP</th>
+    <td> 28492-576</td>
   </tr>
   <tr>
     <th align="left">Resultado encontrado</th>
-    <td> </td>
+    <td> Entidade alterada com sucesso</td>
   </tr>
   <tr>
     <th align="left">Conclusão</th>
-    <td> </td>
+    <td>O sistema funcionou como deveria </td>
   </tr>
 </table>
 
 Print:
 
+![atualizar entidade dados validos pesquisando](https://github.com/user-attachments/assets/38101c18-709f-413e-b64d-4549bda69b6c)
 
 **Cenário de teste:** 3 (Inserir dados inválidos sem pesquisar a Entidade)
 
@@ -2848,56 +2854,59 @@ Print:
     <td> 3 </td>
   </tr>
   <tr>
-    <th align="left">Nova Entidade</th>
-    <td> </td>
+    <th align="left">Entidade</th>
+    <td> Empresa LTDA</td>
   </tr>
   <tr>
     <th align="left">Novo CNPJ</th>
-    <td> </td>
+    <td> oi </td>
   </tr>
   <tr>
-    <th align="left">Novo Telefone 1</th>
-    <td> </td>
+    <th align="left">Telefone 1</th>
+    <td> 98765-4321</td>
   </tr>
   <tr>
     <th align="left">Novo Telefone 2</th>
-    <td> </td>
+    <td> a </td>
   </tr>
   <tr>
-    <th align="left">Nova Rua</th>
-    <td> </td>
+    <th align="left">Rua</th>
+    <td> Rua dos Palmitos</td>
   </tr>
   <tr>
-    <th align="left">Novo Bairro</th>
-    <td> </td>
+    <th align="left"> Bairro</th>
+    <td> Centro</td>
   </tr>
   <tr>
-    <th align="left">Novo Estado</th>
-    <td> </td>
+    <th align="left">Estado</th>
+    <td> São Paulo</td>
   </tr>
   <tr>
-    <th align="left">Novo Número</th>
-    <td> </td>
+    <th align="left">Número</th>
+    <td> 224</td>
   </tr>
   <tr>
-    <th align="left">Nova Cidade</th>
-    <td> </td>
+    <th align="left">Cidade</th>
+    <td> São Paulo</td>
   </tr>
   <tr>
-    <th align="left">Novo CEP</th>
-    <td> </td>
+    <th align="left">CEP</th>
+    <td> 28492-576</td>
   </tr>
   <tr>
     <th align="left">Resultado encontrado</th>
-    <td> </td>
+    <td> Entidade alterada com sucesso</td>
   </tr>
   <tr>
     <th align="left">Conclusão</th>
-    <td> </td>
+    <td>O sistema não funcionou como deveria </td>
   </tr>
 </table>
 
 Print:
+
+
+![atualizar entidade dados invalidos](https://github.com/user-attachments/assets/223560ba-1811-4ef0-9963-50d6856b640f)
 
 
 **Cenário de teste:** 4 (Inserir dados insuficientes sem pesquisar a Entidade)
@@ -2915,56 +2924,60 @@ Print:
     <td> 4 </td>
   </tr>
   <tr>
-    <th align="left">Nova Entidade</th>
-    <td> </td>
+    <th align="left">Entidade</th>
+    <td> Empresa LTDA</td>
   </tr>
   <tr>
     <th align="left">Novo CNPJ</th>
-    <td> </td>
+    <td>   </td>
   </tr>
   <tr>
-    <th align="left">Novo Telefone 1</th>
-    <td> </td>
+    <th align="left">Telefone 1</th>
+    <td> 98765-4321</td>
   </tr>
   <tr>
     <th align="left">Novo Telefone 2</th>
-    <td> </td>
+    <td>   </td>
   </tr>
   <tr>
-    <th align="left">Nova Rua</th>
-    <td> </td>
+    <th align="left">Rua</th>
+    <td> Rua dos Palmitos</td>
   </tr>
   <tr>
     <th align="left">Novo Bairro</th>
-    <td> </td>
+    <td>  </td>
   </tr>
   <tr>
-    <th align="left">Novo Estado</th>
-    <td> </td>
+    <th align="left">Estado</th>
+    <td> São Paulo</td>
   </tr>
   <tr>
-    <th align="left">Novo Número</th>
-    <td> </td>
+    <th align="left">Número</th>
+    <td> 224</td>
   </tr>
   <tr>
-    <th align="left">Nova Cidade</th>
-    <td> </td>
+    <th align="left">Cidade</th>
+    <td> São Paulo</td>
   </tr>
   <tr>
-    <th align="left">Novo CEP</th>
-    <td> </td>
+    <th align="left">CEP</th>
+    <td> 28492-576</td>
   </tr>
   <tr>
     <th align="left">Resultado encontrado</th>
-    <td> </td>
+    <td> Entidade alterada com sucesso</td>
   </tr>
   <tr>
     <th align="left">Conclusão</th>
-    <td> </td>
+    <td>O sistema não funcionou como deveria </td>
   </tr>
 </table>
 
 Print:
+
+
+
+![atualizar entidade dados insuficientes](https://github.com/user-attachments/assets/4ca1d826-3b81-43c2-9531-4517802baebe)
 
 
 **Cenário de teste:** 5 (Inserir dados inválidos pesquisando a Entidade)
@@ -2983,61 +2996,62 @@ Print:
   </tr>
   <tr>
     <th align="left">Nome ao pesquisar a Entidade</th>
-    <td> </td>
+    <td> Empresa LTDA </td>
   </tr>
   <tr>
-    <th align="left">Nova Entidade</th>
-    <td> </td>
+    <th align="left">Entidade</th>
+    <td> Empresa LTDA </td>
   </tr>
   <tr>
     <th align="left">Novo CNPJ</th>
-    <td> </td>
+    <td> gh</td>
   </tr>
   <tr>
-    <th align="left">Novo Telefone 1</th>
-    <td> </td>
+    <th align="left">Telefone 1</th>
+    <td> 98765-4321</td>
   </tr>
   <tr>
     <th align="left">Novo Telefone 2</th>
-    <td> </td>
+    <td> aw </td>
   </tr>
   <tr>
-    <th align="left">Nova Rua</th>
-    <td> </td>
+    <th align="left">Rua</th>
+    <td> Rua dos Palmitos </td>
   </tr>
   <tr>
     <th align="left">Novo Bairro</th>
-    <td> </td>
+    <td> esd </td>
   </tr>
   <tr>
-    <th align="left">Novo Estado</th>
-    <td> </td>
+    <th align="left">Estado</th>
+    <td> São Paulo </td>
   </tr>
   <tr>
     <th align="left">Novo Número</th>
-    <td> </td>
+    <td> r </td>
   </tr>
   <tr>
-    <th align="left">Nova Cidade</th>
-    <td> </td>
+    <th align="left">Cidade</th>
+    <td> São Paulo</td>
   </tr>
   <tr>
     <th align="left">Novo CEP</th>
-    <td> </td>
+    <td> jkdhgk </td>
   </tr>
   <tr>
     <th align="left">Resultado encontrado</th>
-    <td> </td>
+    <td> Entidade alterada com sucesso</td>
   </tr>
   <tr>
     <th align="left">Conclusão</th>
-    <td> </td>
+    <td> O sistema não funciona como deveria</td>
   </tr>
 </table>
 
 Print:
 
 
+![atualizar entidade dados invalidos pesquisando](https://github.com/user-attachments/assets/4edc0c7c-68b0-4c8f-ae4f-3c02eabb08b6)
 
 
 
@@ -3058,7 +3072,7 @@ Print:
   </tr>
   <tr>
     <th align="left">Nome ao pesquisar a Entidade</th>
-    <td> </td>
+    <td> Empresa LTDA</td>
   </tr>
   <tr>
     <th align="left">Nova Entidade</th>
@@ -3102,11 +3116,11 @@ Print:
   </tr>
   <tr>
     <th align="left">Resultado encontrado</th>
-    <td> </td>
+    <td> Entidade alterada com sucesso</td>
   </tr>
   <tr>
     <th align="left">Conclusão</th>
-    <td> </td>
+    <td> O sistema não funcionou como deveria</td>
   </tr>
 </table>
 
@@ -3114,6 +3128,7 @@ Print:
 
 
 
+![atualizar entidade dados insuficientes pesquisando](https://github.com/user-attachments/assets/c7c02fb2-f876-4dae-93e9-7d710cdcd333)
 
 
 
