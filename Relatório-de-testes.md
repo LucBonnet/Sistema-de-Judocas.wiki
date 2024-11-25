@@ -47,81 +47,78 @@ O objetivo deste documento é fornecer uma visão geral dos testes a serem reali
   </tr>
   <tr>
     <th align="left">Nome</th>
-    <td> </td>
+    <td> André Pedro </td>
   </tr>
   <tr>
     <th align="left">Registro CBJ</th>
-    <td> </td>
+    <td> 2024/001234-SP </td>
   </tr>
   <tr>
     <th align="left">Email</th>
-    <td> </td>
+    <td> Andresp@gmail.com </td>
   </tr>
   <tr>
     <th align="left">RG:</th>
-    <td> </td>
+    <td> 12.345.678-9 </td>
   </tr>
   <tr>
     <th align="left">Telefone 1</th>
-    <td> </td>
+    <td> 98765-4321</td>
   </tr>
   <tr>
     <th align="left">CPF</th>
-    <td> </td>
+    <td> 169.320.408-83 </td>
   </tr>
   <tr>
     <th align="left">Data de Nascimento</th>
-    <td> </td>
+    <td> 7 de nov de 2002</td>
   </tr>
   <tr>
     <th align="left">Órgão Expedidor</th>
-    <td> </td>
+    <td> CBJ </td>
   </tr>
   <tr>
     <th align="left">Telefone 2</th>
-    <td> </td>
+    <td> 12345-6789</td>
   </tr>
   <tr>
     <th align="left">Rua</th>
-    <td> </td>
+    <td> rua </td>
   </tr>
   <tr>
     <th align="left">Bairro</th>
-    <td> </td>
+    <td> bairro </td>
   </tr>
   <tr>
     <th align="left">Estado</th>
-    <td> </td>
+    <td> estado </td>
   </tr>
   <tr>
     <th align="left">Número</th>
-    <td> </td>
+    <td> 126 </td>
   </tr>
   <tr>
     <th align="left">Cidade</th>
-    <td> </td>
+    <td> cidade </td>
   </tr>
   <tr>
     <th align="left">CEP</th>
-    <td> </td>
+    <td> 28492-576 </td>
   </tr>
   <tr>
     <th align="left">Resultado encontrado</th>
-    <td> </td>
+    <td> Aluno cadastrado com sucesso</td>
   </tr>
   <tr>
     <th align="left">Conclusão</th>
-    <td> </td>
+    <td> O sistema funcionou como deveria</td>
   </tr>
 </table>
 
 Print:
 
 
-
-
-
-
+![cadastrar aluno dados validos](https://github.com/user-attachments/assets/e5460050-9ecd-4411-9d50-e76a6013a012)
 
 
 
@@ -142,71 +139,71 @@ Print:
   </tr>
   <tr>
     <th align="left">Nome</th>
-    <td> </td>
+    <td> 154658 </td>
   </tr>
   <tr>
     <th align="left">Registro CBJ</th>
-    <td> </td>
+    <td> oi </td>
   </tr>
   <tr>
     <th align="left">Email</th>
-    <td> </td>
+    <td> abc </td>
   </tr>
   <tr>
     <th align="left">RG:</th>
-    <td> </td>
+    <td> afg </td>
   </tr>
   <tr>
     <th align="left">Telefone 1</th>
-    <td> </td>
+    <td> trew </td>
   </tr>
   <tr>
     <th align="left">CPF</th>
-    <td> </td>
+    <td> opuy </td>
   </tr>
   <tr>
     <th align="left">Data de Nascimento</th>
-    <td> </td>
+    <td> 27 de nov de 2026</td>
   </tr>
   <tr>
     <th align="left">Órgão Expedidor</th>
-    <td> </td>
+    <td> 45 </td>
   </tr>
   <tr>
     <th align="left">Telefone 2</th>
-    <td> </td>
+    <td> uyt </td>
   </tr>
   <tr>
     <th align="left">Rua</th>
-    <td> </td>
+    <td> 4579</td>
   </tr>
   <tr>
     <th align="left">Bairro</th>
-    <td> </td>
+    <td> 1 </td>
   </tr>
   <tr>
     <th align="left">Estado</th>
-    <td> </td>
+    <td> 2 </td>
   </tr>
   <tr>
     <th align="left">Número</th>
-    <td> </td>
+    <td> a </td>
   </tr>
   <tr>
     <th align="left">Cidade</th>
-    <td> </td>
+    <td> 3 </td>
   </tr>
   <tr>
     <th align="left">CEP</th>
-    <td> </td>
+    <td> 4 </td>
   </tr>
   <tr>
     <th align="left">Resultado encontrado</th>
-    <td> </td>
+    <td> Aluno cadastrado com sucesso</td>
   </tr>
   <tr>
     <th align="left">Conclusão</th>
-    <td> </td>
+    <td> O sistema não funcionou como deveria </td>
   </tr>
 </table>
 
@@ -214,6 +211,7 @@ Print:
 
 
 
+![cadastrar aluno dados invalidos](https://github.com/user-attachments/assets/9c32d6e2-ed17-4192-9cc3-2b29ddc1bd11)
 
 
 
@@ -299,16 +297,17 @@ Print:
   </tr>
   <tr>
     <th align="left">Resultado encontrado</th>
-    <td> </td>
+    <td> Aluno cadastrado com sucesso</td>
   </tr>
   <tr>
     <th align="left">Conclusão</th>
-    <td> </td>
+    <td> O sistema não funcionou como deveria </td>
   </tr>
 </table>
 
 Print:
 
+![cadastrar aluno dados insuficientes](https://github.com/user-attachments/assets/dbd67b70-ed03-4a11-aaf0-4250a7730ad6)
 
 
 ## E2 - Buscar Aluno
@@ -354,7 +353,7 @@ Print:
   </tr>
   <tr>
     <th align="left">Nome</th>
-    <td> </td>
+    <td> André Pedro</td>
   </tr>
   <tr>
     <th align="left">Registro FPIJ</th>
@@ -362,16 +361,17 @@ Print:
   </tr>
   <tr>
     <th align="left">Resultado encontrado</th>
-    <td> </td>
+    <td> A busca retornou o aluno pesquisado</td>
   </tr>
   <tr>
     <th align="left">Conclusão</th>
-    <td> </td>
+    <td> O sistema funcionou como deveria</td>
   </tr>
 </table>
 
 Print:
 
+![buscar aluno dados validos](https://github.com/user-attachments/assets/e850a0bb-cb93-4c72-bfe0-f4ea1aede702)
 
 **Cenário de teste:** 2 (Inserir dados inválidos)
 
@@ -390,7 +390,7 @@ Print:
   </tr>
   <tr>
     <th align="left">Nome</th>
-    <td> </td>
+    <td> Victor </td>
   </tr>
   <tr>
     <th align="left">Registro FPIJ</th>
@@ -398,16 +398,17 @@ Print:
   </tr>
   <tr>
     <th align="left">Resultado encontrado</th>
-    <td> </td>
+    <td> O sistema não retornou nada, mas não informou que não encontrou nenhum aluno</td>
   </tr>
   <tr>
     <th align="left">Conclusão</th>
-    <td> </td>
+    <td> O sistema não funcionou como deveria</td>
   </tr>
 </table>
 
 Print:
 
+![buscar aluno dados invalidos](https://github.com/user-attachments/assets/c7625f9f-693d-47a2-b8b1-9b42f7ef0527)
 
 
 
@@ -457,78 +458,78 @@ Print:
     <td> 1 </td>
   </tr>
   <tr>
-    <th align="left">Novo Nome</th>
-    <td> </td>
+    <th align="left">Nome</th>
+    <td> André Pedro </td>
   </tr>
   <tr>
-    <th align="left">Novo Registro CBJ</th>
-    <td> </td>
+    <th align="left">Registro CBJ</th>
+    <td> 2024/001234-SP </td>
   </tr>
   <tr>
-    <th align="left">Novo Email</th>
-    <td> </td>
+    <th align="left">Email</th>
+    <td> Andresp@gmail.com </td>
   </tr>
   <tr>
-    <th align="left">Novo RG:</th>
-    <td> </td>
+    <th align="left">RG:</th>
+    <td> 12.345.678-9 </td>
   </tr>
   <tr>
-    <th align="left">Novo Telefone 1</th>
-    <td> </td>
+    <th align="left">Telefone 1</th>
+    <td> 98765-4321</td>
   </tr>
   <tr>
-    <th align="left">Novo CPF</th>
-    <td> </td>
+    <th align="left">CPF</th>
+    <td> 169.320.408-83 </td>
   </tr>
   <tr>
-    <th align="left">Nova Data de Nascimento</th>
-    <td> </td>
+    <th align="left">Data de Nascimento</th>
+    <td> 7 de nov de 2002</td>
   </tr>
   <tr>
-    <th align="left">Novo Órgão Expedidor</th>
-    <td> </td>
+    <th align="left">Órgão Expedidor</th>
+    <td> CBJ </td>
   </tr>
   <tr>
-    <th align="left">Novo Telefone 2</th>
-    <td> </td>
+    <th align="left">Telefone 2</th>
+    <td> 12345-6789</td>
   </tr>
   <tr>
     <th align="left">Nova Rua</th>
-    <td> </td>
+    <td> ruarua </td>
   </tr>
   <tr>
     <th align="left">Novo Bairro</th>
-    <td> </td>
+    <td> bairrobairro </td>
   </tr>
   <tr>
     <th align="left">Novo Estado</th>
-    <td> </td>
+    <td> estadoestado </td>
   </tr>
   <tr>
     <th align="left">Novo Número</th>
-    <td> </td>
+    <td> 26 </td>
   </tr>
   <tr>
     <th align="left">Nova Cidade</th>
-    <td> </td>
+    <td> cidadecidade </td>
   </tr>
   <tr>
-    <th align="left">Novo CEP</th>
-    <td> </td>
+    <th align="left">CEP</th>
+    <td> 28492-576 </td>
   </tr>
   <tr>
     <th align="left">Resultado encontrado</th>
-    <td> </td>
+    <td> Aluno atualizado com sucesso</td>
   </tr>
   <tr>
     <th align="left">Conclusão</th>
-    <td> </td>
+    <td> O sistema funcionou como deveria</td>
   </tr>
 </table>
 
 Print:
 
-
+![atualizar aluno dados validos](https://github.com/user-attachments/assets/a91d8655-2d82-4f8d-a42a-cd2a8c03f66f)
 
 **Cenário de teste:** 2 (Inserir dados válidos pesquisando o Aluno)
 
