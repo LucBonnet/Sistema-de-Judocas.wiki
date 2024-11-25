@@ -547,84 +547,88 @@ Print:
   </tr>
   <tr>
     <th align="left">Nome ao buscar Aluno</th>
-    <td> </td>
-  </tr>
+    <td> André Pedro </td>
+  </tr> 
+  <tr>
   <tr>
     <th align="left">Registro FPIJ ao buscar Aluno</th>
-    <td> </td>
+    <td>  </td>
+  </tr> 
+  <tr>
+  <tr>
+    <th align="left">Nome</th>
+    <td> André Pedro </td>
   </tr>
   <tr>
-    <th align="left">Novo Nome</th>
-    <td> </td>
-  </tr>
-  <tr>
-    <th align="left">Novo Registro CBJ</th>
-    <td> </td>
+    <th align="left">Registro CBJ</th>
+    <td> 2024/001234-SP </td>
   </tr>
   <tr>
     <th align="left">Novo Email</th>
-    <td> </td>
+    <td> Andrepedrosp@gmail.com </td>
   </tr>
   <tr>
-    <th align="left">Novo RG:</th>
-    <td> </td>
+    <th align="left">RG:</th>
+    <td> 12.345.678-9 </td>
   </tr>
   <tr>
-    <th align="left">Novo Telefone 1</th>
-    <td> </td>
+    <th align="left">Telefone 1</th>
+    <td> 98765-4321</td>
   </tr>
   <tr>
-    <th align="left">Novo CPF</th>
-    <td> </td>
+    <th align="left">CPF</th>
+    <td> 169.320.408-83 </td>
   </tr>
   <tr>
-    <th align="left">Nova Data de Nascimento</th>
-    <td> </td>
+    <th align="left">Data de Nascimento</th>
+    <td> 7 de nov de 2002</td>
   </tr>
   <tr>
-    <th align="left">Novo Órgão Expedidor</th>
-    <td> </td>
+    <th align="left">Órgão Expedidor</th>
+    <td> CBJ </td>
   </tr>
   <tr>
-    <th align="left">Novo Telefone 2</th>
-    <td> </td>
+    <th align="left">Telefone 2</th>
+    <td> 12345-6789</td>
   </tr>
   <tr>
-    <th align="left">Nova Rua</th>
-    <td> </td>
+    <th align="left">Rua</th>
+    <td> ruarua </td>
   </tr>
   <tr>
-    <th align="left">Novo Bairro</th>
-    <td> </td>
+    <th align="left">Bairro</th>
+    <td> bairrobairro </td>
   </tr>
   <tr>
-    <th align="left">Novo Estado</th>
-    <td> </td>
+    <th align="left">Estado</th>
+    <td> estadoestado </td>
   </tr>
   <tr>
-    <th align="left">Novo Número</th>
-    <td> </td>
+    <th align="left">Número</th>
+    <td> 26 </td>
   </tr>
   <tr>
-    <th align="left">Nova Cidade</th>
-    <td> </td>
+    <th align="left">Cidade</th>
+    <td> cidadecidade </td>
   </tr>
   <tr>
-    <th align="left">Novo CEP</th>
-    <td> </td>
+    <th align="left">CEP</th>
+    <td> 28492-576 </td>
   </tr>
   <tr>
     <th align="left">Resultado encontrado</th>
-    <td> </td>
+    <td> Aluno atualizado com sucesso</td>
   </tr>
   <tr>
     <th align="left">Conclusão</th>
-    <td> </td>
+    <td> O sistema funcionou como deveria</td>
   </tr>
 </table>
 
+
 Print:
 
+![atualizar aluno dados validos pesquisando aluno](https://github.com/user-attachments/assets/5ef8a1df-4966-419a-b947-01a28c5c75b7)
 
 **Cenário de teste:** 3 (Inserir dados inválidos sem pesquisar o Aluno)
 
@@ -636,82 +640,87 @@ Print:
 
 **Resultado obtido:** 
 
+
 <table>
   <tr>
     <th align="left">Id Cenário</th>
     <td> 3 </td>
   </tr>
   <tr>
-    <th align="left">Novo Nome</th>
-    <td> </td>
+    <th align="left">Nome</th>
+    <td> André Pedro </td>
   </tr>
   <tr>
-    <th align="left">Novo Registro CBJ</th>
-    <td> </td>
+    <th align="left">Registro CBJ</th>
+    <td> 2024/001234-SP </td>
   </tr>
   <tr>
-    <th align="left">Novo Email</th>
-    <td> </td>
+    <th align="left">Email</th>
+    <td> Andrepedrosp@gmail.com </td>
   </tr>
   <tr>
-    <th align="left">Novo RG:</th>
-    <td> </td>
+    <th align="left">RG:</th>
+    <td> 12.345.678-9 </td>
   </tr>
   <tr>
-    <th align="left">Novo Telefone 1</th>
-    <td> </td>
+    <th align="left">Telefone 1</th>
+    <td> 98765-4321</td>
   </tr>
   <tr>
     <th align="left">Novo CPF</th>
-    <td> </td>
+    <td> ko </td>
   </tr>
   <tr>
-    <th align="left">Nova Data de Nascimento</th>
-    <td> </td>
+    <th align="left">Data de Nascimento</th>
+    <td> 7 de nov de 2002</td>
   </tr>
   <tr>
-    <th align="left">Novo Órgão Expedidor</th>
-    <td> </td>
+    <th align="left">Órgão Expedidor</th>
+    <td> CBJ </td>
   </tr>
   <tr>
-    <th align="left">Novo Telefone 2</th>
-    <td> </td>
+    <th align="left">Telefone 2</th>
+    <td> 12345-6789</td>
   </tr>
   <tr>
-    <th align="left">Nova Rua</th>
-    <td> </td>
+    <th align="left">Rua</th>
+    <td> ruarua </td>
   </tr>
   <tr>
-    <th align="left">Novo Bairro</th>
-    <td> </td>
+    <th align="left">Bairro</th>
+    <td> bairrobairro </td>
   </tr>
   <tr>
-    <th align="left">Novo Estado</th>
-    <td> </td>
+    <th align="left">Estado</th>
+    <td> estadoestado </td>
   </tr>
   <tr>
-    <th align="left">Novo Número</th>
-    <td> </td>
+    <th align="left">Número</th>
+    <td> 26 </td>
   </tr>
   <tr>
-    <th align="left">Nova Cidade</th>
-    <td> </td>
+    <th align="left">Cidade</th>
+    <td> cidadecidade </td>
   </tr>
   <tr>
-    <th align="left">Novo CEP</th>
-    <td> </td>
+    <th align="left">CEP</th>
+    <td> 28492-576 </td>
   </tr>
   <tr>
     <th align="left">Resultado encontrado</th>
-    <td> </td>
+    <td> Aluno atualizado com sucesso</td>
   </tr>
   <tr>
     <th align="left">Conclusão</th>
-    <td> </td>
+    <td> O sistema não funcionou como deveria</td>
   </tr>
 </table>
 
 Print:
+
+
+![atualizar aluno dados invalidos nao pesquisando aluno](https://github.com/user-attachments/assets/a83d5bb2-d8f3-4150-b2dc-fb5423ca6345)
+
 
 
 **Cenário de teste:** 4 (Inserir dados insuficientes sem pesquisar o Aluno)
@@ -729,76 +738,79 @@ Print:
     <td> 4 </td>
   </tr>
   <tr>
-    <th align="left">Novo Nome</th>
+    <th align="left">Nome</th>
+    <td> André Pedro </td>
+  </tr>
+  <tr>
+    <th align="left"> Novo Registro CBJ</th>
     <td> </td>
   </tr>
   <tr>
-    <th align="left">Novo Registro CBJ</th>
-    <td> </td>
-  </tr>
-  <tr>
-    <th align="left">Novo Email</th>
-    <td> </td>
+    <th align="left">Email</th>
+    <td> Andrepedrosp@gmail.com </td>
   </tr>
   <tr>
     <th align="left">Novo RG:</th>
-    <td> </td>
+    <td>  </td>
   </tr>
   <tr>
-    <th align="left">Novo Telefone 1</th>
-    <td> </td>
+    <th align="left">Telefone 1</th>
+    <td> 98765-4321</td>
   </tr>
   <tr>
-    <th align="left">Novo CPF</th>
-    <td> </td>
+    <th align="left">CPF</th>
+    <td> ko </td>
   </tr>
   <tr>
-    <th align="left">Nova Data de Nascimento</th>
-    <td> </td>
+    <th align="left">Data de Nascimento</th>
+    <td> 7 de nov de 2002</td>
   </tr>
   <tr>
-    <th align="left">Novo Órgão Expedidor</th>
-    <td> </td>
+    <th align="left">Órgão Expedidor</th>
+    <td> CBJ </td>
   </tr>
   <tr>
-    <th align="left">Novo Telefone 2</th>
-    <td> </td>
+    <th align="left">Telefone 2</th>
+    <td> 12345-6789</td>
   </tr>
   <tr>
-    <th align="left">Nova Rua</th>
-    <td> </td>
+    <th align="left">Rua</th>
+    <td> ruarua </td>
   </tr>
   <tr>
-    <th align="left">Novo Bairro</th>
-    <td> </td>
+    <th align="left">Bairro</th>
+    <td> bairrobairro </td>
   </tr>
   <tr>
-    <th align="left">Novo Estado</th>
-    <td> </td>
+    <th align="left">Estado</th>
+    <td> estadoestado </td>
   </tr>
   <tr>
-    <th align="left">Novo Número</th>
-    <td> </td>
+    <th align="left">Número</th>
+    <td> 26 </td>
   </tr>
   <tr>
-    <th align="left">Nova Cidade</th>
-    <td> </td>
+    <th align="left">Cidade</th>
+    <td> cidadecidade </td>
   </tr>
   <tr>
-    <th align="left">Novo CEP</th>
-    <td> </td>
+    <th align="left">CEP</th>
+    <td> 28492-576 </td>
   </tr>
   <tr>
     <th align="left">Resultado encontrado</th>
-    <td> </td>
+    <td> Aluno atualizado com sucesso</td>
   </tr>
   <tr>
     <th align="left">Conclusão</th>
-    <td> </td>
+    <td> O sistema não funcionou como deveria</td>
   </tr>
 </table>
 
 Print:
+
+
+![atualizar aluno dados insuficiente nao pesquisando aluno](https://github.com/user-attachments/assets/0170575a-5925-4c80-a3a8-d202834a243c)
 
 
 **Cenário de teste:** 5 (Inserir dados inválidos pesquisando o Aluno)
@@ -817,86 +829,86 @@ Print:
   </tr>
   <tr>
     <th align="left">Nome ao buscar Aluno</th>
-    <td> </td>
-  </tr>
+    <td> André Pedro </td>
+  </tr> 
   <tr>
     <th align="left">Registro FPIJ ao buscar Aluno</th>
-    <td> </td>
+    <td>  </td>
+  </tr>  
+  <tr>
+    <th align="left">Nome</th>
+    <td> André Pedro </td>
   </tr>
   <tr>
-    <th align="left">Novo Nome</th>
-    <td> </td>
+    <th align="left">Registro CBJ</th>
+    <td> 2024/011234-SP </td>
   </tr>
   <tr>
-    <th align="left">Novo Registro CBJ</th>
-    <td> </td>
+    <th align="left">Email</th>
+    <td> Andrepedrosp@gmail.com </td>
   </tr>
   <tr>
-    <th align="left">Novo Email</th>
-    <td> </td>
+    <th align="left"> RG:</th>
+    <td> 12.345.678-9 </td>
   </tr>
   <tr>
-    <th align="left">Novo RG:</th>
-    <td> </td>
+    <th align="left">Telefone 1</th>
+    <td> 98765-4321</td>
   </tr>
   <tr>
-    <th align="left">Novo Telefone 1</th>
-    <td> </td>
-  </tr>
-  <tr>
-    <th align="left">Novo CPF</th>
-    <td> </td>
+    <th align="left">CPF</th>
+    <td> ko </td>
   </tr>
   <tr>
     <th align="left">Nova Data de Nascimento</th>
-    <td> </td>
+    <td> oito </td>
   </tr>
   <tr>
-    <th align="left">Novo Órgão Expedidor</th>
-    <td> </td>
+    <th align="left">Órgão Expedidor</th>
+    <td> CBJ </td>
   </tr>
   <tr>
-    <th align="left">Novo Telefone 2</th>
-    <td> </td>
+    <th align="left">Telefone 2</th>
+    <td> 12345-6789</td>
   </tr>
   <tr>
-    <th align="left">Nova Rua</th>
-    <td> </td>
+    <th align="left">Rua</th>
+    <td> ruarua </td>
   </tr>
   <tr>
-    <th align="left">Novo Bairro</th>
-    <td> </td>
+    <th align="left">Bairro</th>
+    <td> bairrobairro </td>
   </tr>
   <tr>
-    <th align="left">Novo Estado</th>
-    <td> </td>
+    <th align="left">Estado</th>
+    <td> estadoestado </td>
   </tr>
   <tr>
-    <th align="left">Novo Número</th>
-    <td> </td>
+    <th align="left">Número</th>
+    <td> 26 </td>
   </tr>
   <tr>
-    <th align="left">Nova Cidade</th>
-    <td> </td>
+    <th align="left">Cidade</th>
+    <td> cidadecidade </td>
   </tr>
   <tr>
-    <th align="left">Novo CEP</th>
-    <td> </td>
+    <th align="left">CEP</th>
+    <td> 28492-576 </td>
   </tr>
   <tr>
     <th align="left">Resultado encontrado</th>
-    <td> </td>
+    <td> Aluno atualizado com sucesso</td>
   </tr>
   <tr>
     <th align="left">Conclusão</th>
-    <td> </td>
+    <td> O sistema não funcionou como deveria</td>
   </tr>
 </table>
 
 Print:
 
 
-
+![atualizar aluno dados invalidos pesquisando aluno](https://github.com/user-attachments/assets/7e463a86-8dad-42f4-918c-5e3e7b44f14c)
 
 
 
@@ -916,7 +928,7 @@ Print:
   </tr>
   <tr>
     <th align="left">Nome ao buscar Aluno</th>
-    <td> </td>
+    <td> 154658 </td>
   </tr>
   <tr>
     <th align="left">Registro FPIJ ao buscar Aluno</th>
@@ -984,19 +996,18 @@ Print:
   </tr>
   <tr>
     <th align="left">Resultado encontrado</th>
-    <td> </td>
+    <td> Aluno atualizado com sucesso</td>
   </tr>
   <tr>
     <th align="left">Conclusão</th>
-    <td> </td>
+    <td> O sistema não funcionou como deveria </td>
   </tr>
 </table>
 
 Print:
 
 
-
-
+![atualizar aluno dados insuficiente pesquisando aluno](https://github.com/user-attachments/assets/dc036923-8d36-4739-b137-3e0b20a669aa)
 
 
 
