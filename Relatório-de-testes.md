@@ -16,9 +16,11 @@ O objetivo deste documento é fornecer uma visão geral dos testes a serem reali
 | Id Cenário | 1 | 2 | 3 |
 |--|--|--|--|
 | Selecionar Cadastrar Aluno | Sim | Sim | Sim |
-| Dados Válidos | Sim | Não | |
-| Dados Inválidos | Não | Sim | |
-| Dados Insuficientes | Não | Não | Sim |
+| Nome | Sim | Não | |
+| Registro CBJ | Não | Sim | |
+| Email | Não | Não | Sim |
+| Email | Não | Não | Sim |
+| Email | Não | Não | Sim |
 | Pós-Condição | Confirmar filiação | Informar dados inválidos | Informar dados obrigatórios insuficientes |
 
 **Objetivo:** Verificação na Adição de um Aluno
