@@ -23,6 +23,10 @@ O objetivo deste documento é fornecer uma visão geral dos testes a serem reali
 
 **Objetivo:** Verificação na Adição de um Aluno
 
+### Pré condições:
+ - O secretário está com o sistema iniciado na tela principal.
+ - A taxa de filiação já foi paga.
+
 ### Procedimentos:
  - O Aluno ou Professor solicita filiação de um Aluno.
  - O Secretário seleciona a opção “Cadastrar Aluno” do sistema.
@@ -331,6 +335,11 @@ Print:
 
 **Objetivo:** Verificação da Busca de um Aluno
 
+### Pré condições:
+ - Já existem alunos cadastrados no sistema.
+ - O secretário já sabe qual aluno vai buscar e algumas dados sobre ele.
+ - O secretário está com o sistema iniciado na tela principal.
+
 ### Procedimentos:
  - O Secretário seleciona a opção “Pesquisar Aluno"
 
@@ -437,6 +446,11 @@ Print:
 | Pós-Condição | Confirmar alteração | Confirmar alteração | Informar dados inválidos | Informar dados obrigatórios insuficientes | Informar dados inválidos | Informar dados obrigatórios insuficientes |
 
 **Objetivo:** Verificação da Atualização de um Aluno
+
+### Pré condições:
+ - O secretário sabe o número de registro do Aluno na Federação, ou sabe outras informações para que possa localizá-lo no sistema.
+ - O secretário está com o sistema iniciado na tela principal.
+
 
 ### Procedimentos:
  - O Secretário seleciona a opção “Atualizar Aluno” no sistema
@@ -1039,6 +1053,10 @@ Print:
 
 **Objetivo:** Verificação na Adição de um Professor
 
+### Pré condições:
+ - O secretário está com o sistema iniciado na tela principal.
+ - O Professor foi autorizado pela Federação para ministrar aulas de judô.
+
 ### Procedimentos:
  - O Professor solicita seu cadastro.
  - O Secretário seleciona a opção “Cadastrar Professor” do sistema.
@@ -1639,6 +1657,13 @@ Print:
 
 **Objetivo:** Verificação da Busca de um Professor
 
+
+### Pré condições:
+ - Já existem professores cadastrados no sistema.
+ - O secretário já sabe qual professor vai buscar e algumas dados sobre ele.
+ - O secretário está com o sistema iniciado na tela principal.
+
+
 ### Procedimentos:
  - O Secretário seleciona a opção “Pesquisar Professor"
 
@@ -1748,6 +1773,11 @@ Print:
 | Pós-Condição | Confirmar alteração | Confirmar alteração | Informar dados inválidos | Informar dados obrigatórios insuficientes | Informar dados inválidos | Informar dados obrigatórios insuficientes |
 
 **Objetivo:** Verificação da Atualização de um Professor
+
+
+### Pré condições:
+ - O secretário sabe o número de registro do Professor, ou sabe outras informações para que possa localizá-lo no sistema.
+ - O secretário está com o sistema iniciado na tela principal.
 
 ### Procedimentos:
  - O Secretário seleciona a opção “Atualizar Professor” no sistema
@@ -2343,6 +2373,10 @@ Print:
 
 **Objetivo:** Verificação na Adição de um Entidade
 
+### Pré condições:
+ - O secretário está com o sistema iniciado na tela principal.
+
+
 ### Procedimentos:
  - O Professor informa que ministra aulas em uma Entidade que ainda não está cadastrada no sistema 
  - O Professor fornece os dados sobre a Entidade.
@@ -2591,6 +2625,12 @@ Print:
 
 **Objetivo:** Verificação da Busca de uma Entidade
 
+### Pré condições:
+ - Já existem entidades cadastradas no sistema.
+ - O secretário já sabe qual entidade vai buscar e algumas dados sobre ela.
+ - O secretário está com o sistema iniciado na tela principal.
+
+
 ### Procedimentos:
  - O Secretário seleciona a opção “Pesquisar Entidade"
 
@@ -2690,6 +2730,9 @@ Print:
 | Pós-Condição | Confirmar alteração | Confirmar alteração | Informar dados inválidos | Informar dados obrigatórios insuficientes | Informar dados inválidos | Informar dados obrigatórios insuficientes |
 
 **Objetivo:** Verificação da Atualização de uma Entidade
+
+### Pré condições:
+ - O secretário está com o sistema iniciado na tela principal.
 
 ### Procedimentos:
  - O Secretário seleciona a opção “Atualizar Entidade” no sistema
