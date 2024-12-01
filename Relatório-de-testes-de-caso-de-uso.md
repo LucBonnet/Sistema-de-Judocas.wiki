@@ -16,42 +16,38 @@ O objetivo deste documento é fornecer uma visão geral dos testes a serem reali
 | Id Cenário | 1 | 2 | 3 |
 |--|--|--|--|
 | Selecionar Cadastrar Aluno | Sim | Sim | Sim |
-| Dados Válidos | Sim | Não | |
-| Dados Inválidos | Não | Sim | |
+| Dados Válidos | Sim | Não | Não |
+| Dados Inválidos | Não | Sim | Sim |
 | Dados Insuficientes | Não | Não | Sim |
 | Pós-Condição | Confirmar filiação | Informar dados inválidos | Informar dados obrigatórios insuficientes |
 
-**Objetivo:** Verificação na Adição de um Aluno
-
-### Pré condições:
- - O secretário está com o sistema iniciado na tela principal.
- - A taxa de filiação já foi paga.
+**Objetivo:** Verificação da adição de um Aluno
 
 ### Procedimentos:
- - O Aluno ou Professor solicita filiação de um Aluno.
- - O Secretário seleciona a opção “Cadastrar Aluno” do sistema.
+ - Selecione a opção "Novo Aluno".
+ - Preencha os campos com as informações do Aluno.
+ - Selecione o botão "Cadastrar".
 
 ### Testes:
 
-**Cenário de teste:** 1 (Inserir dados válidos)
+#### **Cenário de teste 1:**  Inserir dados válidos
 
 **Descrição:** Inserir dados válidos ao adicionar um Aluno
 
 **Resultado esperado:** 
- - O Sistema confirma a filiação do Aluno 
- - O Sistema fornece o número de filiado
+ - O sistema confirma a filiação do Aluno.
+ - O sistema fornece o número de filiado.
 
-
-**Resultado obtido:** 
+##### **Caso de teste 01:**
 
 <table>
   <tr>
-    <th align="left">Id Cenário</th>
-    <td> 1 </td>
+    <th align="left">Caso de teste</th>
+    <td> 01 </td>
   </tr>
   <tr>
     <th align="left">Nome</th>
-    <td> André Pedro </td>
+    <td> Nome: André Pedro </td>
   </tr>
   <tr>
     <th align="left">Registro CBJ</th>
@@ -110,7 +106,7 @@ O objetivo deste documento é fornecer uma visão geral dos testes a serem reali
     <td> 28492-576 </td>
   </tr>
   <tr>
-    <th align="left">Resultado encontrado</th>
+    <th align="left">Resultado obtido</th>
     <td> Aluno cadastrado com sucesso</td>
   </tr>
   <tr>
@@ -125,21 +121,20 @@ Print:
 ![cadastrar aluno dados validos](https://github.com/user-attachments/assets/e5460050-9ecd-4411-9d50-e76a6013a012)
 
 
+#### **Cenário de teste 2:** Inserir dados inválidos
 
-**Cenário de teste:** 2 (Inserir dados inválidos)
-
-**Descrição:** Inserir dados inválidos ao adicionar um Aluno
+**Descrição:** Inserir dados inválidos ao adicionar um Aluno.
 
 **Resultado esperado:** 
- - O Sistema informa que dados inválidos foram fornecidos
- - O Sistema solicita que os dados sejam corrijidos.
+ - O sistema informa que dados inválidos foram fornecidos.
+ - O sistema solicita que os dados sejam corrigidos.
 
-**Resultado obtido:** 
+##### **Caso de teste 02:**
 
 <table>
   <tr>
-    <th align="left">Id Cenário</th>
-    <td> 2 </td>
+    <th align="left">Caso de teste</th>
+    <td> 02 </td>
   </tr>
   <tr>
     <th align="left">Nome</th>
@@ -202,7 +197,7 @@ Print:
     <td> 4 </td>
   </tr>
   <tr>
-    <th align="left">Resultado encontrado</th>
+    <th align="left">Resultado obtido</th>
     <td> Aluno cadastrado com sucesso</td>
   </tr>
   <tr>
@@ -220,24 +215,20 @@ Print:
 
 
 
+#### **Cenário de teste 3:** Inserir dados insuficientes
 
-
-
-**Cenário de teste:** 3 (Inserir dados insuficientes)
-
-**Descrição:** Inserir dados insuficientes ao adicionar um Aluno
+**Descrição:** Inserir dados insuficientes ao adicionar um Aluno.
 
 **Resultado esperado:** 
- - O Sistema informa que dados obrigatórios não foram fornecidos
- - O Sistema solicita que os dados sejam fornecidos.
+ - O sistema informa que dados obrigatórios não foram fornecidos.
+ - O sistema solicita que os dados sejam fornecidos.
 
-
-**Resultado obtido:** 
+##### **Caso de teste 03:**
 
 <table>
   <tr>
-    <th align="left">Id Cenário</th>
-    <td> 3 </td>
+    <th align="left">Caso de teste</th>
+    <td> 03 </td>
   </tr>
   <tr>
     <th align="left">Nome</th>
@@ -300,7 +291,7 @@ Print:
     <td> </td>
   </tr>
   <tr>
-    <th align="left">Resultado encontrado</th>
+    <th align="left">Resultado obtido</th>
     <td> Aluno cadastrado com sucesso</td>
   </tr>
   <tr>
@@ -335,30 +326,29 @@ Print:
 
 **Objetivo:** Verificação da Busca de um Aluno
 
-### Pré condições:
- - Já existem alunos cadastrados no sistema.
- - O secretário já sabe qual aluno vai buscar e algumas dados sobre ele.
- - O secretário está com o sistema iniciado na tela principal.
-
 ### Procedimentos:
- - O Secretário seleciona a opção “Pesquisar Aluno"
+ - O Secretário seleciona a opção “Buscar Aluno"
+ - Preencha os campos de busca
+ - Selecione o botão "Buscar"
 
 ### Testes:
 
-**Cenário de teste:** 1 (Inserir dados válidos)
+#### **Cenário de teste 1:** Inserir dados válidos
 
-**Descrição:** Buscar um Aluno préviamente cadastrado
+**Pré-condições:**
+ - Assegure que o aluno esteja cadastrado.
+
+**Descrição:** Buscar um Aluno previamente cadastrado.
 
 **Resultado esperado:** 
- - O Sistema retorna uma lista de Alunos
+ - O sistema retorna uma lista de Alunos.
 
-
-**Resultado obtido:** 
+##### **Caso de teste 01:** 
 
 <table>
   <tr>
-    <th align="left">Id Cenário</th>
-    <td> 1 </td>
+    <th align="left">Caso de teste</th>
+    <td> 01 </td>
   </tr>
   <tr>
     <th align="left">Nome</th>
@@ -369,7 +359,7 @@ Print:
     <td> </td>
   </tr>
   <tr>
-    <th align="left">Resultado encontrado</th>
+    <th align="left">Resultado obtido</th>
     <td> A busca retornou o Aluno pesquisado</td>
   </tr>
   <tr>
@@ -382,20 +372,23 @@ Print:
 
 ![buscar aluno dados validos](https://github.com/user-attachments/assets/e850a0bb-cb93-4c72-bfe0-f4ea1aede702)
 
-**Cenário de teste:** 2 (Inserir dados inválidos)
+#### **Cenário de teste 2:** Inserir dados inválidos
 
-**Descrição:** Buscar um Aluno que não foi cadastrado
+**Pré-condições:**
+ - Assegure que o aluno não esteja cadastrado.
+
+**Descrição:** Buscar um Aluno que não foi cadastrado.
 
 **Resultado esperado:** 
- -  Sistema informa que nenhum Aluno foi encontrado
+ - O sistema informa que nenhum Aluno foi encontrado.
 
 
-**Resultado obtido:** 
+##### **Caso de teste 02:** 
 
 <table>
   <tr>
-    <th align="left">Id Cenário</th>
-    <td> 2 </td>
+    <th align="left">Caso de teste</th>
+    <td> 02 </td>
   </tr>
   <tr>
     <th align="left">Nome</th>
@@ -406,7 +399,7 @@ Print:
     <td> </td>
   </tr>
   <tr>
-    <th align="left">Resultado encontrado</th>
+    <th align="left">Resultado obtido</th>
     <td> O sistema não retornou nada, mas não informou que não encontrou nenhum Aluno</td>
   </tr>
   <tr>
@@ -418,8 +411,6 @@ Print:
 Print:
 
 ![buscar aluno dados invalidos](https://github.com/user-attachments/assets/c7625f9f-693d-47a2-b8b1-9b42f7ef0527)
-
-
 
 
 ## E3 - Atualizar Aluno
@@ -434,6 +425,7 @@ Print:
 | Cenário 4 | Fluxo principal | Fluxo Alternativo 3|
 | Cenário 5 | Fluxo principal | Fluxo Alternativo 1 | Fluxo Alternativo 2|
 | Cenário 6 | Fluxo principal | Fluxo Alternativo 1 | Fluxo Alternativo 3|
+
 ### Tabela de Decisão:
 
 | Id Cenário | 1 | 2 | 3 | 4 | 5 | 6 |
@@ -445,31 +437,32 @@ Print:
 | Novos Dados Insuficientes | Não | Não | Não | Sim | Não | Sim |
 | Pós-Condição | Confirmar alteração | Confirmar alteração | Informar dados inválidos | Informar dados obrigatórios insuficientes | Informar dados inválidos | Informar dados obrigatórios insuficientes |
 
-**Objetivo:** Verificação da Atualização de um Aluno
+**Objetivo:** Verificação da Atualização de um Aluno.
 
-### Pré condições:
- - O secretário sabe o número de registro do Aluno na Federação, ou sabe outras informações para que possa localizá-lo no sistema.
- - O secretário está com o sistema iniciado na tela principal.
-
-
-### Procedimentos:
- - O Secretário seleciona a opção “Atualizar Aluno” no sistema
+### Pré-condições:
+ - Assegure que o aluno esteja cadastrado.
 
 ### Testes:
 
-**Cenário de teste:** 1 (Inserir dados válidos sem pesquisar o Aluno)
+#### **Cenário de teste 1:** Inserir dados válidos sem pesquisar o Aluno.
 
-**Descrição:** Inserir dados válidos ao atualizar um Aluno sem pesquisar por ele
+**Descrição:** Inserir dados válidos ao atualizar um Aluno sem pesquisar por ele.
+
+**Procedimentos:**
+ - Selecione a opção "Editar Aluno" no sistema.
+ - Selecione o aluno desejado.
+ - Modifique os campos para alteração.
+ - Selecione o botão "Atualizar".
 
 **Resultado esperado:** 
- - O Sistema confirma a atualização do Aluno 
+ - O sistema confirma a atualização do Aluno.
 
-**Resultado obtido:** 
+##### **Caso de teste 01:** 
 
 <table>
   <tr>
-    <th align="left">Id Cenário</th>
-    <td> 1 </td>
+    <th align="left">Caso de teste</th>
+    <td> 01 </td>
   </tr>
   <tr>
     <th align="left">Nome</th>
@@ -532,7 +525,7 @@ Print:
     <td> 28492-576 </td>
   </tr>
   <tr>
-    <th align="left">Resultado encontrado</th>
+    <th align="left">Resultado obtido</th>
     <td> Aluno atualizado com sucesso</td>
   </tr>
   <tr>
@@ -545,19 +538,27 @@ Print:
 
 ![atualizar aluno dados validos](https://github.com/user-attachments/assets/a91d8655-2d82-4f8d-a42a-cd2a8c03f66f)
 
-**Cenário de teste:** 2 (Inserir dados válidos pesquisando o Aluno)
+#### **Cenário de teste 2:** Inserir dados válidos pesquisando o Aluno
 
-**Descrição:** Inserir dados válidos ao atualizar um Aluno pesquisando por ele
+**Descrição:** Inserir dados válidos ao atualizar um Aluno pesquisando por ele.
+
+**Procedimentos:**
+ - Selecione a opção "Editar Aluno" no sistema.
+ - Preencha os campos de busca com as informações do aluno.
+ - Selecione o botão "Buscar".
+ - Selecione o aluno desejado.
+ - Modifique os campos para alteração.
+ - Selecione o botão "Atualizar".
 
 **Resultado esperado:** 
- - O Sistema confirma a atualização do Aluno 
+ - O sistema confirma a atualização do Aluno. 
 
-**Resultado obtido:** 
+##### **Caso de teste 02:** 
 
 <table>
   <tr>
-    <th align="left">Id Cenário</th>
-    <td> 2 </td>
+    <th align="left">Caso de teste</th>
+    <td> 02 </td>
   </tr>
   <tr>
     <th align="left">Nome ao buscar Aluno</th>
@@ -630,7 +631,7 @@ Print:
     <td> 28492-576 </td>
   </tr>
   <tr>
-    <th align="left">Resultado encontrado</th>
+    <th align="left">Resultado obtido</th>
     <td> Aluno atualizado com sucesso</td>
   </tr>
   <tr>
@@ -644,21 +645,27 @@ Print:
 
 ![atualizar aluno dados validos pesquisando aluno](https://github.com/user-attachments/assets/5ef8a1df-4966-419a-b947-01a28c5c75b7)
 
-**Cenário de teste:** 3 (Inserir dados inválidos sem pesquisar o Aluno)
+#### **Cenário de teste 3:** Inserir dados inválidos sem pesquisar o Aluno
 
-**Descrição:** Inserir dados inválidos ao atualizar um Aluno sem pesquisar por ele
+**Descrição:** Inserir dados inválidos ao atualizar um Aluno sem pesquisar por ele.
+
+**Procedimentos:**
+ - Selecione a opção "Editar Aluno" no sistema.
+ - Selecione o aluno desejado.
+ - Modifique os campos para alteração.
+ - Selecione o botão "Atualizar".
 
 **Resultado esperado:** 
- - O Sistema Informar que os dados são inválidos
+ - O sistema Informar que os dados são inválidos.
 
 
-**Resultado obtido:** 
+##### **Caso de teste 03:** 
 
 
 <table>
   <tr>
-    <th align="left">Id Cenário</th>
-    <td> 3 </td>
+    <th align="left">Caso de teste</th>
+    <td> 03 </td>
   </tr>
   <tr>
     <th align="left">Nome</th>
@@ -721,7 +728,7 @@ Print:
     <td> 28492-576 </td>
   </tr>
   <tr>
-    <th align="left">Resultado encontrado</th>
+    <th align="left">Resultado obtido</th>
     <td> Aluno atualizado com sucesso</td>
   </tr>
   <tr>
@@ -737,19 +744,25 @@ Print:
 
 
 
-**Cenário de teste:** 4 (Inserir dados insuficientes sem pesquisar o Aluno)
+#### **Cenário de teste 4:** Inserir dados insuficientes sem pesquisar o Aluno
 
-**Descrição:** Inserir dados insuficientes ao atualizar um Aluno sem pesquisar por ele
+**Descrição:** Inserir dados insuficientes ao atualizar um Aluno sem pesquisar por ele.
+
+**Procedimentos:**
+ - Selecione a opção "Editar Aluno" no sistema.
+ - Selecione o aluno desejado.
+ - Modifique os campos para alteração.
+ - Selecione o botão "Atualizar".
 
 **Resultado esperado:** 
- - O Sistema Informar que os dados obrigatórios são insuficientes
+ - O sistema Informar que os dados obrigatórios são insuficientes.
 
-**Resultado obtido:** 
+##### **Caso de teste 04:** 
 
 <table>
   <tr>
-    <th align="left">Id Cenário</th>
-    <td> 4 </td>
+    <th align="left">Caso de teste</th>
+    <td> 04 </td>
   </tr>
   <tr>
     <th align="left">Nome</th>
@@ -812,7 +825,7 @@ Print:
     <td> 28492-576 </td>
   </tr>
   <tr>
-    <th align="left">Resultado encontrado</th>
+    <th align="left">Resultado obtido</th>
     <td> Aluno atualizado com sucesso</td>
   </tr>
   <tr>
@@ -827,19 +840,27 @@ Print:
 ![atualizar aluno dados insuficiente nao pesquisando aluno](https://github.com/user-attachments/assets/0170575a-5925-4c80-a3a8-d202834a243c)
 
 
-**Cenário de teste:** 5 (Inserir dados inválidos pesquisando o Aluno)
+#### **Cenário de teste 5:** Inserir dados inválidos pesquisando o Aluno
 
-**Descrição:** Inserir dados inválidos ao atualizar um Aluno pesquisando por ele
+**Descrição:** Inserir dados inválidos ao atualizar um Aluno pesquisando por ele.
+
+**Procedimentos:**
+ - Selecione a opção "Editar Aluno" no sistema.
+ - Preencha os campos de busca com as informações do aluno.
+ - Selecione o botão "Buscar".
+ - Selecione o aluno desejado.
+ - Modifique os campos para alteração.
+ - Selecione o botão "Atualizar".
 
 **Resultado esperado:** 
- - O Sistema Informar que os dados são inválidos 
+ - O sistema Informar que os dados são inválidos.
 
-**Resultado obtido:** 
+##### **Caso de teste 05:** 
 
 <table>
   <tr>
-    <th align="left">Id Cenário</th>
-    <td> 5 </td>
+    <th align="left">Caso de teste</th>
+    <td> 05 </td>
   </tr>
   <tr>
     <th align="left">Nome ao buscar Aluno</th>
@@ -910,7 +931,7 @@ Print:
     <td> 28492-576 </td>
   </tr>
   <tr>
-    <th align="left">Resultado encontrado</th>
+    <th align="left">Resultado obtido</th>
     <td> Aluno atualizado com sucesso</td>
   </tr>
   <tr>
@@ -926,19 +947,27 @@ Print:
 
 
 
-**Cenário de teste:** 6 (Inserir dados insuficientes pesquisando o Aluno)
+#### **Cenário de teste 6:** Inserir dados insuficientes pesquisando o Aluno
 
-**Descrição:** Inserir dados insuficientes ao atualizar um Aluno pesquisando por ele
+**Descrição:** Inserir dados insuficientes ao atualizar um Aluno pesquisando por ele.
+
+**Procedimentos:**
+ - Selecione a opção "Editar Aluno" no sistema.
+ - Preencha os campos de busca com as informações do aluno.
+ - Selecione o botão "Buscar".
+ - Selecione o aluno desejado.
+ - Modifique os campos para alteração.
+ - Selecione o botão "Atualizar".
 
 **Resultado esperado:** 
- - O Sistema Informar que os dados obrigatórios são insuficientes 
+ - O sistema Informar que os dados obrigatórios são insuficientes. 
 
-**Resultado obtido:** 
+##### **Caso de teste 06:** 
 
 <table>
   <tr>
-    <th align="left">Id Cenário</th>
-    <td> 6 </td>
+    <th align="left">Caso de teste</th>
+    <td> 06 </td>
   </tr>
   <tr>
     <th align="left">Nome ao buscar Aluno</th>
@@ -1009,7 +1038,7 @@ Print:
     <td> </td>
   </tr>
   <tr>
-    <th align="left">Resultado encontrado</th>
+    <th align="left">Resultado obtido</th>
     <td> Aluno atualizado com sucesso</td>
   </tr>
   <tr>
@@ -1051,33 +1080,31 @@ Print:
 | Dados Insuficientes | Não | Não | Não | Sim | Não | Sim |
 | Pós-Condição | Confirmar cadastro | Confirmar cadastro | Informar dados inválidos | Informar dados obrigatórios insuficientes | Informar dados inválidos | Informar dados obrigatórios insuficientes |
 
-**Objetivo:** Verificação na Adição de um Professor
-
-### Pré condições:
- - O secretário está com o sistema iniciado na tela principal.
- - O Professor foi autorizado pela Federação para ministrar aulas de judô.
-
-### Procedimentos:
- - O Professor solicita seu cadastro.
- - O Secretário seleciona a opção “Cadastrar Professor” do sistema.
+**Objetivo:** Verificação na Adição de um Professor.
 
 ### Testes:
 
-**Cenário de teste:** 1 (Inserir dados válidos)
+**Cenário de teste 1:** Inserir dados válidos.
 
-**Descrição:** Inserir dados válidos ao adicionar um Professor
+**Descrição:** Inserir dados válidos ao adicionar um Professor.
+
+**Procedimetos:**
+  - Selecione a opção "Novo Professor".
+  - Selecione o botão "No".
+  - Preencha os campos com as informações do professor.
+  - Selecione o botão "Cadastrar".
 
 **Resultado esperado:** 
- - O Sistema confirma o cadastro do Professor
- - O Sistema fornece o número de filiado
+ - O sistema confirma o cadastro do Professor.
+ - O sistema fornece o número de filiado.
 
 
-**Resultado obtido:** 
+**Caso de teste 01:** 
 
 <table>
   <tr>
-    <th align="left">Id Cenário</th>
-    <td>1</td>
+    <th align="left">Caso de teste</th>
+    <td>01</td>
   </tr>
   <tr>
     <th align="left">Nome</th>
@@ -1140,7 +1167,7 @@ Print:
     <td>28492-576</td>
   </tr>
   <tr>
-    <th align="left">Resultado encontrado</th>
+    <th align="left">Resultado obtido</th>
     <td>Professor cadastrado com sucesso</td>
   </tr>
   <tr>
@@ -1160,20 +1187,32 @@ Print:
 
 
 
-**Cenário de teste:** 2 (Inserir dados válidos pesquisando por filiado)
+**Cenário de teste 2:** Inserir dados válidos pesquisando por filiado.
 
-**Descrição:** Inserir dados válidos pesquisando por um professor já cadastrado como filiado
+**Descrição:** Inserir dados válidos pesquisando por um professor já cadastrado como filiado.
+
+**Pré-condições:**
+  - Assegure que o professor esteja cadastrado como filiado.
+
+**Procedimetos:**
+  - Selecione a opção "Novo Professor".
+  - Selecione o botão "Yes".
+  - Preencha os campos de busca com as informações do professor.
+  - Selecione o botão "Buscar".
+  - Selecione o professor desejado.
+  - Preencha os campos com as informações do professor.
+  - Selecione o botão "Atualizar".
 
 **Resultado esperado:** 
- - O Sistema confirma o cadastro do Professor
- - O Sistema fornece o número de filiado
+ - O sistema confirma o cadastro do Professor.
+ - O sistema fornece o número de filiado.
 
-**Resultado obtido:** 
+**Caso de teste 02:** 
 
 <table>
   <tr>
-    <th align="left">Id Cenário</th>
-    <td> 2 </td>
+    <th align="left">Caso de teste</th>
+    <td> 02 </td>
   </tr>
   <tr>
     <th align="left">Nome ao buscar filiado</th>
@@ -1244,7 +1283,7 @@ Print:
     <td> </td>
   </tr>
   <tr>
-    <th align="left">Resultado encontrado</th>
+    <th align="left">Resultado obtido</th>
     <td> Não é possivel realizar a busca por filiado, no lugar ele busca professores já cadastrados</td>
   </tr>
   <tr>
@@ -1258,21 +1297,26 @@ Print:
 
 ![cadastrar professor dados validos filiado](https://github.com/user-attachments/assets/b1f38e7c-d3a1-427c-921f-9fd3717412ad)
 
-**Cenário de teste:** 3 (Inserir dados inválidos)
+#### **Cenário de teste 3:** Inserir dados inválidos
 
-**Descrição:** Inserir dados inválidos ao adicionar um Professor
+**Descrição:** Inserir dados inválidos ao adicionar um Professor.
+
+**Procedimetos:**
+  - Selecione a opção "Novo Professor".
+  - Selecione o botão "No".
+  - Preencha os campos com as informações do professor.
+  - Selecione o botão "Cadastrar".
 
 **Resultado esperado:** 
- - O Sistema informa que dados inválidos foram fornecidos
- - O Sistema solicita que os dados sejam corrijidos.
+ - O sistema informa que dados inválidos foram fornecidos.
+ - O sistema solicita que os dados sejam corrijidos.
 
-
-**Resultado obtido:** 
+##### **Caso de teste 03:** 
 
 <table>
   <tr>
-    <th align="left">Id Cenário</th>
-    <td> 3 </td>
+    <th align="left">Caso de teste</th>
+    <td> 03 </td>
   </tr>
   <tr>
     <th align="left">Nome</th>
@@ -1335,7 +1379,7 @@ Print:
     <td> sd</td>
   </tr>
   <tr>
-    <th align="left">Resultado encontrado</th>
+    <th align="left">Resultado obtido</th>
     <td> Professor cadastrado com sucesso</td>
   </tr>
   <tr>
@@ -1348,21 +1392,27 @@ Print:
 
 ![cadastrar professor dados invalidos ](https://github.com/user-attachments/assets/65d267e8-7338-4083-8a9e-86378d29149e)
 
-**Cenário de teste:** 4 (Inserir dados insuficientes)
+#### **Cenário de teste 4:** Inserir dados insuficientes
 
-**Descrição:** Inserir dados insuficientes ao adicionar um Professor
+**Descrição:** Inserir dados insuficientes ao adicionar um Professor.
+
+**Procedimetos:**
+  - Selecione a opção "Novo Professor".
+  - Selecione o botão "No".
+  - Preencha os campos com as informações do professor.
+  - Selecione o botão "Cadastrar".
 
 **Resultado esperado:** 
- - O Sistema informa que dados obrigatórios não foram fornecidos
- - O Sistema solicita que os dados sejam fornecidos.
+ - O sistema informa que dados obrigatórios não foram fornecidos.
+ - O sistema solicita que os dados sejam fornecidos.
 
 
-**Resultado obtido:** 
+##### **Caso de teste 04:** 
 
 <table>
   <tr>
-    <th align="left">Id Cenário</th>
-    <td> 4 </td>
+    <th align="left">Caso de teste</th>
+    <td> 04 </td>
   </tr>
   <tr>
     <th align="left">Nome</th>
@@ -1425,7 +1475,7 @@ Print:
     <td> </td>
   </tr>
   <tr>
-    <th align="left">Resultado encontrado</th>
+    <th align="left">Resultado obtido</th>
     <td> Professor cadastrado com sucesso</td>
   </tr>
   <tr>
@@ -1438,20 +1488,32 @@ Print:
 
 ![cadastrar professor dados insuficientes](https://github.com/user-attachments/assets/505dba39-e4e3-486b-a989-0e6fb9471a22)
 
-**Cenário de teste:** 5 (Inserir dados inválidos pesquisando por filiado)
+#### **Cenário de teste 5:** Inserir dados inválidos pesquisando por filiado.
 
-**Descrição:** Inserir dados inválidos pesquisando por um professor já cadastrado como filiado
+**Descrição:** Inserir dados inválidos pesquisando por um professor já cadastrado como filiado.
+
+**Pré-condições:**
+  - Assegure que o professor esteja cadastrado como filiado.
+
+**Procedimetos:**
+  - Selecione a opção "Novo Professor".
+  - Selecione o botão "Yes".
+  - Preencha os campos de busca com as informações do professor.
+  - Selecione o botão "Buscar".
+  - Selecione o professor desejado.
+  - Preencha os campos com as informações do professor.
+  - Selecione o botão "Atualizar".
 
 **Resultado esperado:** 
- - O Sistema informa que dados inválidos foram fornecidos
- - O Sistema solicita que os dados sejam corrijidos.
+ - O sistema informa que dados inválidos foram fornecidos.
+ - O sistema solicita que os dados sejam corrigidos.
 
-**Resultado obtido:** 
+##### **Caso de teste 05:** 
 
 <table>
   <tr>
-    <th align="left">Id Cenário</th>
-    <td> 5 </td>
+    <th align="left">Caso de teste</th>
+    <td> 05 </td>
   </tr>
   <tr>
     <th align="left">Nome ao buscar filiado</th>
@@ -1522,7 +1584,7 @@ Print:
     <td> </td>
   </tr>
   <tr>
-    <th align="left">Resultado encontrado</th>
+    <th align="left">Resultado obtido</th>
     <td> Não é possivel realizar a busca por filiado, no lugar ele busca professores já cadastrados</td>
   </tr>
   <tr>
@@ -1537,20 +1599,32 @@ Print:
 ![cadastrar professor dados validos filiado](https://github.com/user-attachments/assets/b1f38e7c-d3a1-427c-921f-9fd3717412ad)
 
 
-**Cenário de teste:** 6 (Inserir dados insuficientes pesquisando por filiado)
+#### **Cenário de teste 6:** Inserir dados insuficientes pesquisando por filiado
 
 **Descrição:** Inserir dados insuficientes pesquisando por um professor já cadastrado como filiado
 
-**Resultado esperado:** 
- - O Sistema informa que dados obrigatórios não foram fornecidos
- - O Sistema solicita que os dados sejam fornecidos.
+**Pré-condições:**
+  - Assegure que o professor esteja cadastrado como filiado.
 
-**Resultado obtido:** 
+**Procedimetos:**
+  - Selecione a opção "Novo Professor".
+  - Selecione o botão "Yes".
+  - Preencha os campos de busca com as informações do professor.
+  - Selecione o botão "Buscar".
+  - Selecione o professor desejado.
+  - Preencha os campos com as informações do professor.
+  - Selecione o botão "Atualizar".
+
+**Resultado esperado:** 
+ - O sistema informa que dados obrigatórios não foram fornecidos
+ - O sistema solicita que os dados sejam fornecidos.
+
+##### **Caso de teste 06:** 
 
 <table>
   <tr>
-    <th align="left">Id Cenário</th>
-    <td> 6 </td>
+    <th align="left">Caso de teste</th>
+    <td> 06 </td>
   </tr>
   <tr>
     <th align="left">Nome ao buscar filiado</th>
@@ -1621,7 +1695,7 @@ Print:
     <td> </td>
   </tr>
   <tr>
-    <th align="left">Resultado encontrado</th>
+    <th align="left">Resultado obtido</th>
     <td> Não é possivel realizar a busca por filiado, no lugar ele busca professores já cadastrados</td>
   </tr>
   <tr>
@@ -1655,34 +1729,33 @@ Print:
 | Dados Inválidos | Não | Sim | 
 | Pós-Condição | Retornar lista de Professores | Informar nenhum Professor encontrado |
 
-**Objetivo:** Verificação da Busca de um Professor
+**Objetivo:** Verificação da Busca de um Professor.
 
 
-### Pré condições:
- - Já existem professores cadastrados no sistema.
- - O secretário já sabe qual professor vai buscar e algumas dados sobre ele.
- - O secretário está com o sistema iniciado na tela principal.
-
+### Pré-condições:
+ - Assegure que o professor esteja cadastrado.
 
 ### Procedimentos:
- - O Secretário seleciona a opção “Pesquisar Professor"
+ - Selecione a opção "Buscar Professor".
+ - Preencha os campos com as informaçòes do professor.
+ - Selecione o botão "Buscar".
 
 ### Testes:
 
-**Cenário de teste:** 1 (Inserir dados válidos)
+#### **Cenário de teste 1:** Inserir dados válidos
 
-**Descrição:** Buscar um Professor préviamente cadastrado
+**Descrição:** Buscar um Professor previamente cadastrado.
 
 **Resultado esperado:** 
- - O Sistema retorna uma lista de Professor
+ - O sistema retorna uma lista de Professor.
 
 
-**Resultado obtido:** 
+##### **Caso de teste 01:** 
 
 <table>
   <tr>
-    <th align="left">Id Cenário</th>
-    <td> 1 </td>
+    <th align="left">Caso de teste</th>
+    <td> 01 </td>
   </tr>
   <tr>
     <th align="left">Nome</th>
@@ -1693,7 +1766,7 @@ Print:
     <td> </td>
   </tr>
   <tr>
-    <th align="left">Resultado encontrado</th>
+    <th align="left">Resultado obtido</th>
     <td> A busca retornou o aluno pesquisado </td>
   </tr>
   <tr>
@@ -1708,20 +1781,20 @@ Print:
 
 
 
-**Cenário de teste:** 2 (Inserir dados inválidos)
+#### **Cenário de teste 2:** Inserir dados inválidos
 
-**Descrição:** Buscar um Professor que não foi cadastrado
+**Descrição:** Buscar um Professor que não foi cadastrado.
 
 **Resultado esperado:** 
- -  Sistema informa que nenhum Professor foi encontrado
+ - O sistema informa que nenhum Professor foi encontrado.
 
 
-**Resultado obtido:** 
+##### **Caso de teste 02:** 
 
 <table>
   <tr>
-    <th align="left">Id Cenário</th>
-    <td> 2 </td>
+    <th align="left">Caso de teste</th>
+    <td> 02 </td>
   </tr>
   <tr>
     <th align="left">Nome</th>
@@ -1732,7 +1805,7 @@ Print:
     <td> </td>
   </tr>
   <tr>
-    <th align="left">Resultado encontrado</th>
+    <th align="left">Resultado obtido</th>
     <td> O sistema não retornou nada, mas não informou que não encontrou nenhum professor</td>
   </tr>
   <tr>
@@ -1772,31 +1845,36 @@ Print:
 | Novos Dados Insuficientes | Não | Não | Não | Sim | Não | Sim |
 | Pós-Condição | Confirmar alteração | Confirmar alteração | Informar dados inválidos | Informar dados obrigatórios insuficientes | Informar dados inválidos | Informar dados obrigatórios insuficientes |
 
-**Objetivo:** Verificação da Atualização de um Professor
+**Objetivo:** Verificação da Atualização de um Professor.
 
 
-### Pré condições:
- - O secretário sabe o número de registro do Professor, ou sabe outras informações para que possa localizá-lo no sistema.
- - O secretário está com o sistema iniciado na tela principal.
+### Pré-condições:
+ - Assegure que o professor esteja cadastrado.
 
-### Procedimentos:
- - O Secretário seleciona a opção “Atualizar Professor” no sistema
+**Pré-condições:**
+  - Assegure que o professor esteja cadastrado como filiado.
 
 ### Testes:
 
-**Cenário de teste:** 1 (Inserir dados válidos sem pesquisar o Professor)
+#### **Cenário de teste 1:** Inserir dados válidos sem pesquisar o Professor
 
-**Descrição:** Inserir dados válidos ao atualizar um Professor sem pesquisar por ele
+**Descrição:** Inserir dados válidos ao atualizar um Professor sem pesquisar por ele.
 
 **Resultado esperado:** 
- - O Sistema confirma a atualização do Professor
+ - O sistema confirma a atualização do Professor.
 
-**Resultado obtido:** 
+**Procedimentos:**
+ - Selecione a opção "Editar Professor" no sistema.
+ - Selecione o professor desejado.
+ - Modifique os campos para alteração.
+ - Selecione o botão "Atualizar".
+
+##### **Caso de teste 01:** 
 
 <table>
   <tr>
-    <th align="left">Id Cenário</th>
-    <td>1</td>
+    <th align="left">Caso de teste</th>
+    <td>01</td>
   </tr>
   <tr>
     <th align="left">Nome</th>
@@ -1859,7 +1937,7 @@ Print:
     <td>28492-576</td>
   </tr>
   <tr>
-    <th align="left">Resultado encontrado</th>
+    <th align="left">Resultado obtido</th>
     <td>Professor atualizado com sucesso</td>
   </tr>
   <tr>
@@ -1873,19 +1951,27 @@ Print:
 ![atualizar professor dados validos](https://github.com/user-attachments/assets/b7d67ef9-e72d-4c0a-9ff7-a7eccf9c6b4e)
 
 
-**Cenário de teste:** 2 (Inserir dados válidos pesquisando o Professor)
+#### **Cenário de teste 2:** Inserir dados válidos pesquisando o Professor
 
-**Descrição:** Inserir dados válidos ao atualizar um Professor pesquisando por ele
+**Descrição:** Inserir dados válidos ao atualizar um Professor pesquisando por ele.
+
+**Procedimentos:**
+ - Selecione a opção "Editar Professor" no sistema.
+ - Preencha os campos de busca com as informações do professor.
+ - Selecione o botão "Buscar".
+ - Selecione o professor desejado.
+ - Modifique os campos para alteração.
+ - Selecione o botão "Atualizar".
 
 **Resultado esperado:** 
- - O Sistema confirma a atualização do Professor
+ - O sistema confirma a atualização do Professor.
 
-**Resultado obtido:** 
+##### **Caso de teste 02:** 
 
 <table>
   <tr>
-    <th align="left">Id Cenário</th>
-    <td> 2 </td>
+    <th align="left">Caso de teste</th>
+    <td> 02 </td>
   </tr>
   <tr>
     <th align="left">Nome ao buscar Professor</th>
@@ -1956,7 +2042,7 @@ Print:
     <td>28492-576</td>
   </tr>
   <tr>
-    <th align="left">Resultado encontrado</th>
+    <th align="left">Resultado obtido</th>
     <td> Professor atualizado com sucesso</td>
   </tr>
   <tr>
@@ -1972,19 +2058,25 @@ Print:
 
 
 
-**Cenário de teste:** 3 (Inserir dados inválidos sem pesquisar o Professor)
+#### **Cenário de teste 3:** Inserir dados inválidos sem pesquisar o Professor
 
-**Descrição:** Inserir dados inválidos ao atualizar um Professor sem pesquisar por ele
+**Descrição:** Inserir dados inválidos ao atualizar um Professor sem pesquisar por ele.
+
+**Procedimentos:**
+ - Selecione a opção "Editar Professor" no sistema.
+ - Selecione o professor desejado.
+ - Modifique os campos para alteração.
+ - Selecione o botão "Atualizar".
 
 **Resultado esperado:** 
- - O Sistema Informar que os dados são inválidos
+ - O sistema Informar que os dados são inválidos.
 
-**Resultado obtido:** 
+##### **Caso de teste 3:** 
 
 <table>
   <tr>
-    <th align="left">Id Cenário</th>
-    <td> 3 </td>
+    <th align="left">Caso de teste</th>
+    <td> 03 </td>
   </tr>
   <tr>
     <th align="left">Nome</th>
@@ -2047,7 +2139,7 @@ Print:
     <td> sd</td>
   </tr>
   <tr>
-    <th align="left">Resultado encontrado</th>
+    <th align="left">Resultado obtido</th>
     <td> Professor atualizado com sucesso</td>
   </tr>
   <tr>
@@ -2064,19 +2156,25 @@ Print:
 
 
 
-**Cenário de teste:** 4 (Inserir dados insuficientes sem pesquisar o Professor)
+#### **Cenário de teste 4:** Inserir dados insuficientes sem pesquisar o Professor
 
-**Descrição:** Inserir dados insuficientes ao atualizar um Professor sem pesquisar por ele
+**Descrição:** Inserir dados insuficientes ao atualizar um Professor sem pesquisar por ele.
+
+**Procedimentos:**
+ - Selecione a opção "Editar Professor" no sistema.
+ - Selecione o professor desejado.
+ - Modifique os campos para alteração.
+ - Selecione o botão "Atualizar".
 
 **Resultado esperado:** 
- - O Sistema Informar que os dados obrigatórios são insuficientes
+ - O sistema Informar que os dados obrigatórios são insuficientes.
 
-**Resultado obtido:** 
+##### **Caso de teste 04:** 
 
 <table>
   <tr>
-    <th align="left">Id Cenário</th>
-    <td> 4 </td>
+    <th align="left">Caso de teste</th>
+    <td> 04 </td>
   </tr>
   <tr>
     <th align="left">Nome</th>
@@ -2139,7 +2237,7 @@ Print:
     <td> sd</td>
   </tr>
   <tr>
-    <th align="left">Resultado encontrado</th>
+    <th align="left">Resultado obtido</th>
     <td> Professor atualizado com sucesso</td>
   </tr>
   <tr>
@@ -2153,19 +2251,27 @@ Print:
 ![atualizar professor dados insuficientes pesquisando professor](https://github.com/user-attachments/assets/7115cf7e-6c6a-4f7c-928b-e8df92359838)
 
 
-**Cenário de teste:** 5 (Inserir dados inválidos pesquisando o Professor)
+#### **Cenário de teste 5:** Inserir dados inválidos pesquisando o Professor
 
-**Descrição:** Inserir dados inválidos ao atualizar um Professor pesquisando por ele
+**Descrição:** Inserir dados inválidos ao atualizar um Professor pesquisando por ele.
+
+**Procedimentos:**
+ - Selecione a opção "Editar Professor" no sistema.
+ - Preencha os campos de busca com as informações do professor.
+ - Selecione o botão "Buscar".
+ - Selecione o professor desejado.
+ - Modifique os campos para alteração.
+ - Selecione o botão "Atualizar".
 
 **Resultado esperado:** 
- - O Sistema Informar que os dados são inválidos 
+ - O sistema Informar que os dados são inválidos.
 
-**Resultado obtido:** 
+##### **Caso de teste 05:** 
 
 <table>
   <tr>
-    <th align="left">Id Cenário</th>
-    <td> 5 </td>
+    <th align="left">Caso de teste</th>
+    <td> 05 </td>
   </tr>
   <tr>
     <th align="left">Nome ao buscar Professor</th>
@@ -2236,7 +2342,7 @@ Print:
     <td>28492-576</td>
   </tr>
   <tr>
-    <th align="left">Resultado encontrado</th>
+    <th align="left">Resultado obtido</th>
     <td> Professor atualizado com sucesso</td>
   </tr>
   <tr>
@@ -2253,19 +2359,27 @@ Print:
 
 
 
-**Cenário de teste:** 6 (Inserir dados insuficientes pesquisando o Professor)
+#### **Cenário de teste 6:** Inserir dados insuficientes pesquisando o Professor
 
-**Descrição:** Inserir dados insuficientes ao atualizar um Professor pesquisando por ele
+**Descrição:** Inserir dados insuficientes ao atualizar um Professor pesquisando por ele.
+
+**Procedimentos:**
+ - Selecione a opção "Editar Professor" no sistema.
+ - Preencha os campos de busca com as informações do professor.
+ - Selecione o botão "Buscar".
+ - Selecione o professor desejado.
+ - Modifique os campos para alteração.
+ - Selecione o botão "Atualizar".
 
 **Resultado esperado:** 
- - O Sistema Informar que os dados obrigatórios são insuficientes 
+ - O sistema Informar que os dados obrigatórios são insuficientes.
 
-**Resultado obtido:** 
+##### **Caso de teste 06:** 
 
 <table>
   <tr>
-    <th align="left">Id Cenário</th>
-    <td> 6 </td>
+    <th align="left">Caso de teste</th>
+    <td> 06 </td>
   </tr>
   <tr>
     <th align="left">Nome ao buscar Professor</th>
@@ -2336,7 +2450,7 @@ Print:
     <td>28492-576</td>
   </tr>
   <tr>
-    <th align="left">Resultado encontrado</th>
+    <th align="left">Resultado obtido</th>
     <td> Professor atualizado com sucesso</td>
   </tr>
   <tr>
@@ -2373,30 +2487,27 @@ Print:
 
 **Objetivo:** Verificação na Adição de um Entidade
 
-### Pré condições:
- - O secretário está com o sistema iniciado na tela principal.
-
-
 ### Procedimentos:
- - O Professor informa que ministra aulas em uma Entidade que ainda não está cadastrada no sistema 
- - O Professor fornece os dados sobre a Entidade.
+ - Selecione a opção "Nova Entidade".
+ - Preencha os campos com as informações da entidade.
+ - Selecione o botão "Cadastrar".
 
 ### Testes:
 
-**Cenário de teste:** 1 (Inserir dados válidos)
+#### **Cenário de teste 1:** Inserir dados válidos
 
-**Descrição:** Inserir dados válidos ao adicionar uma Entidade
+**Descrição:** Inserir dados válidos ao adicionar uma Entidade.
 
 **Resultado esperado:** 
- - O Sistema confirma o cadastro da Entidade
+ - O sistema confirma o cadastro da Entidade.
 
 
-**Resultado obtido:** 
+##### **Caso de teste 01:** 
 
 <table>
   <tr>
-    <th align="left">Id Cenário</th>
-    <td> 1 </td>
+    <th align="left">Caso de teste</th>
+    <td> 01 </td>
   </tr>
   <tr>
     <th align="left">Entidade</th>
@@ -2439,7 +2550,7 @@ Print:
     <td> 28492-576</td>
   </tr>
   <tr>
-    <th align="left">Resultado encontrado</th>
+    <th align="left">Resultado obtido</th>
     <td> Entidade cadastrada com sucesso</td>
   </tr>
   <tr>
@@ -2455,24 +2566,20 @@ Print:
 
 
 
+#### **Cenário de teste 2:** Inserir dados inválidos
 
-
-
-
-**Cenário de teste:** 2 (Inserir dados inválidos)
-
-**Descrição:** Inserir dados inválidos ao adicionar uma Entidade
+**Descrição:** Inserir dados inválidos ao adicionar uma Entidade.
 
 **Resultado esperado:** 
- - O Sistema informa que dados inválidos foram fornecidos
- - O Sistema solicita que os dados sejam corrijidos.
+ - O sistema informa que dados inválidos foram fornecidos.
+ - O sistema solicita que os dados sejam corrijidos.
 
-**Resultado obtido:** 
+##### **Caso de teste 02:** 
 
 <table>
   <tr>
-    <th align="left">Id Cenário</th>
-    <td> 2 </td>
+    <th align="left">Caso de teste</th>
+    <td> 02 </td>
   </tr>
   <tr>
     <th align="left">Entidade</th>
@@ -2515,7 +2622,7 @@ Print:
     <td> kkkkkk</td>
   </tr>
   <tr>
-    <th align="left">Resultado encontrado</th>
+    <th align="left">Resultado obtido</th>
     <td> Entidade cadastrada com sucesso</td>
   </tr>
   <tr>
@@ -2533,21 +2640,21 @@ Print:
 
 
 
-**Cenário de teste:** 3 (Inserir dados insuficientes)
+##### **Cenário de teste 3:** Inserir dados insuficientes
 
 **Descrição:** Inserir dados insuficientes ao adicionar uma Entidade
 
 **Resultado esperado:** 
- - O Sistema informa que dados obrigatórios não foram fornecidos
- - O Sistema solicita que os dados sejam fornecidos.
+ - O sistema informa que dados obrigatórios não foram fornecidos.
+ - O sistema solicita que os dados sejam fornecidos.
 
 
-**Resultado obtido:** 
+##### **Caso de teste 03:** 
 
 <table>
   <tr>
-    <th align="left">Id Cenário</th>
-    <td> 3 </td>
+    <th align="left">Caso de teste</th>
+    <td> 03 </td>
   </tr>
   <tr>
     <th align="left">Entidade</th>
@@ -2590,7 +2697,7 @@ Print:
     <td> </td>
   </tr>
   <tr>
-    <th align="left">Resultado encontrado</th>
+    <th align="left">Resultado obtido</th>
     <td> Entidade cadastrada com sucesso</td>
   </tr>
   <tr>
@@ -2623,40 +2730,39 @@ Print:
 | Dados Inválidos | Não | Sim | 
 | Pós-Condição | Retornar lista de Entidades | Informar nenhuma Entidade encontrada |
 
-**Objetivo:** Verificação da Busca de uma Entidade
-
-### Pré condições:
- - Já existem entidades cadastradas no sistema.
- - O secretário já sabe qual entidade vai buscar e algumas dados sobre ela.
- - O secretário está com o sistema iniciado na tela principal.
-
+**Objetivo:** Verificação da Busca de uma Entidade.
 
 ### Procedimentos:
- - O Secretário seleciona a opção “Pesquisar Entidade"
+ - Selecione a opção "Buscar Entidade" 
+ - Preencha os campos com as informações da entidade
+ - Selecione o botão "Buscar"
 
 ### Testes:
 
-**Cenário de teste:** 1 (Inserir dados válidos)
+#### **Cenário de teste 1:** Inserir dados válidos
 
-**Descrição:** Buscar uma Entidade préviamente cadastrado
+**Descrição:** Buscar uma Entidade previamente cadastrado.
+
+**Pré-condições:**
+ - Assegure que a entidade esteja cadastrada.
 
 **Resultado esperado:** 
- - O Sistema retorna umaa lista de Entidades
+ - O sistema retorna uma lista de Entidades.
 
 
-**Resultado obtido:** 
+##### **Caso de teste 01:** 
 
 <table>
   <tr>
-    <th align="left">Id Cenário</th>
-    <td> 1 </td>
+    <th align="left">Caso de teste</th>
+    <td> 01 </td>
   </tr>
   <tr>
     <th align="left">Nome</th>
     <td> Empresa Fictícia LTDA</td>
   </tr>
   <tr>
-    <th align="left">Resultado encontrado</th>
+    <th align="left">Resultado obtido</th>
     <td> O sistema retornou a Entidade pesquisada</td>
   </tr>
   <tr>
@@ -2670,27 +2776,30 @@ Print:
 ![buscar entidade dados validos](https://github.com/user-attachments/assets/c028fdda-14dd-46c9-b43b-4671ff02c6c1)
 
 
-**Cenário de teste:** 2 (Inserir dados inválidos)
+#### **Cenário de teste 2:** Inserir dados inválidos
 
-**Descrição:** Buscar uma Entidade que não foi cadastrada
+**Descrição:** Buscar uma Entidade que não foi cadastrada.
+
+**Pré-condições:**
+ - Assegure que a entidade não esteja cadastrada.
 
 **Resultado esperado:** 
- -  Sistema informa que nenhuma Entidade foi encontrada
+ - O sistema informa que nenhuma Entidade foi encontrada.
 
 
-**Resultado obtido:** 
+##### **Caso de teste 02:** 
 
 <table>
   <tr>
-    <th align="left">Id Cenário</th>
-    <td> 2 </td>
+    <th align="left">Caso de teste</th>
+    <td> 02 </td>
   </tr>
   <tr>
     <th align="left">Nome</th>
     <td> vivo </td>
   </tr>
   <tr>
-    <th align="left">Resultado encontrado</th>
+    <th align="left">Resultado obtido</th>
     <td> O sistema não retornou nada, mas não informou que não encontrou nenhuma Entidade</td>
   </tr>
   <tr>
@@ -2731,27 +2840,30 @@ Print:
 
 **Objetivo:** Verificação da Atualização de uma Entidade
 
-### Pré condições:
- - O secretário está com o sistema iniciado na tela principal.
-
-### Procedimentos:
- - O Secretário seleciona a opção “Atualizar Entidade” no sistema
+### Pré-condições:
+ - Assegure que a entidade esteja cadastrada.
 
 ### Testes:
 
-**Cenário de teste:** 1 (Inserir dados válidos sem pesquisar a Entidade)
+#### **Cenário de teste 1:** Inserir dados válidos sem pesquisar a Entidade
 
-**Descrição:** Inserir dados válidos ao atualizarr um Aluno sem pesquisar por ele
+**Descrição:** Inserir dados válidos ao atualizarr um Aluno sem pesquisar por ele.
+
+**Procedimentos:**
+ - Selecione a opção "Editar Entidade" no sistema.
+ - Selecione a entidade desejado.
+ - Modifique os campos para alteração.
+ - Selecione o botão "Atualizar".
 
 **Resultado esperado:** 
- - O Sistema confirma a atualização da Entidade
+ - O sistema confirma a atualização da Entidade.
 
-**Resultado obtido:** 
+##### **Caso de teste 01:** 
 
 <table>
   <tr>
-    <th align="left">Id Cenário</th>
-    <td> 1 </td>
+    <th align="left">Caso de teste</th>
+    <td> 01 </td>
   </tr>
   <tr>
     <th align="left">Nova Entidade</th>
@@ -2794,7 +2906,7 @@ Print:
     <td> 28492-576</td>
   </tr>
   <tr>
-    <th align="left">Resultado encontrado</th>
+    <th align="left">Resultado obtido</th>
     <td> Entidade alterada com sucesso</td>
   </tr>
   <tr>
@@ -2809,19 +2921,28 @@ Print:
 ![atualizar entidade dados validos](https://github.com/user-attachments/assets/ffe01555-6015-4ef4-b92e-6e2a80e84924)
 
 
-**Cenário de teste:** 2 (Inserir dados válidos pesquisando a Entidade)
+#### **Cenário de teste 2:** Inserir dados válidos pesquisando a Entidade
 
-**Descrição:** Inserir dados válidos ao atualizar uma Entidade pesquisando por ela
+**Descrição:** Inserir dados válidos ao atualizar uma Entidade pesquisando por ela.
+
+**Procedimentos:**
+ - Selecione a opção "Editar Entidade" no sistema.
+ - Preencha os campos de busca com as informações da entidade.
+ - Selecione o botão "Buscar".
+ - Selecione a entidade desejado.
+ - Modifique os campos para alteração.
+ - Selecione o botão "Atualizar".
+
 
 **Resultado esperado:** 
- - O Sistema confirma a atualização da Entidade
+ - O sistema confirma a atualização da Entidade.
 
-**Resultado obtido:** 
+#### **Caso de teste 02:** 
 
 <table>
   <tr>
-    <th align="left">Id Cenário</th>
-    <td> 2 </td>
+    <th align="left">Caso de teste</th>
+    <td> 02 </td>
   </tr>
   <tr>
     <th align="left">Nome ao pesquisar a Entidade</th>
@@ -2868,7 +2989,7 @@ Print:
     <td> 28492-576</td>
   </tr>
   <tr>
-    <th align="left">Resultado encontrado</th>
+    <th align="left">Resultado obtido</th>
     <td> Entidade alterada com sucesso</td>
   </tr>
   <tr>
@@ -2881,20 +3002,25 @@ Print:
 
 ![atualizar entidade dados validos pesquisando](https://github.com/user-attachments/assets/38101c18-709f-413e-b64d-4549bda69b6c)
 
-**Cenário de teste:** 3 (Inserir dados inválidos sem pesquisar a Entidade)
+#### **Cenário de teste 3:** Inserir dados inválidos sem pesquisar a Entidade
 
-**Descrição:** Inserir dados inválidos ao atualizar uma Entidade sem pesquisar por ela
+**Descrição:** Inserir dados inválidos ao atualizar uma Entidade sem pesquisar por ela.
+
+**Procedimentos:**
+ - Selecione a opção "Editar Entidade" no sistema.
+ - Selecione a entidade desejado.
+ - Modifique os campos para alteração.
+ - Selecione o botão "Atualizar".
 
 **Resultado esperado:** 
- - O Sistema Informar que os dados são inválidos
+ - O sistema Informar que os dados são inválidos.
 
-
-**Resultado obtido:** 
+##### **Caso de teste 03:** 
 
 <table>
   <tr>
-    <th align="left">Id Cenário</th>
-    <td> 3 </td>
+    <th align="left">Caso de teste</th>
+    <td> 03 </td>
   </tr>
   <tr>
     <th align="left">Entidade</th>
@@ -2937,7 +3063,7 @@ Print:
     <td> 28492-576</td>
   </tr>
   <tr>
-    <th align="left">Resultado encontrado</th>
+    <th align="left">Resultado obtido</th>
     <td> Entidade alterada com sucesso</td>
   </tr>
   <tr>
@@ -2952,19 +3078,25 @@ Print:
 ![atualizar entidade dados invalidos](https://github.com/user-attachments/assets/223560ba-1811-4ef0-9963-50d6856b640f)
 
 
-**Cenário de teste:** 4 (Inserir dados insuficientes sem pesquisar a Entidade)
+#### **Cenário de teste 4:** Inserir dados insuficientes sem pesquisar a Entidade
 
-**Descrição:** Inserir dados insuficientes ao atualizar uma Entidade sem pesquisar por ela
+**Descrição:** Inserir dados insuficientes ao atualizar uma Entidade sem pesquisar por ela.
+
+**Procedimentos:**
+ - Selecione a opção "Editar Entidade" no sistema.
+ - Selecione a entidade desejado.
+ - Modifique os campos para alteração.
+ - Selecione o botão "Atualizar".
 
 **Resultado esperado:** 
- - O Sistema Informar que os dados obrigatórios são insuficientes
+ - O sistema Informar que os dados obrigatórios são insuficientes.
 
-**Resultado obtido:** 
+#### **Caso de teste 04:** 
 
 <table>
   <tr>
-    <th align="left">Id Cenário</th>
-    <td> 4 </td>
+    <th align="left">Caso de teste</th>
+    <td> 04 </td>
   </tr>
   <tr>
     <th align="left">Entidade</th>
@@ -3007,7 +3139,7 @@ Print:
     <td> 28492-576</td>
   </tr>
   <tr>
-    <th align="left">Resultado encontrado</th>
+    <th align="left">Resultado obtido</th>
     <td> Entidade alterada com sucesso</td>
   </tr>
   <tr>
@@ -3023,19 +3155,27 @@ Print:
 ![atualizar entidade dados insuficientes](https://github.com/user-attachments/assets/4ca1d826-3b81-43c2-9531-4517802baebe)
 
 
-**Cenário de teste:** 5 (Inserir dados inválidos pesquisando a Entidade)
+#### **Cenário de teste 5:** Inserir dados inválidos pesquisando a Entidade
 
-**Descrição:** Inserir dados inválidos ao atualizar uma Entidade pesquisando por ela
+**Descrição:** Inserir dados inválidos ao atualizar uma Entidade pesquisando por ela.
+
+**Procedimentos:**
+ - Selecione a opção "Editar Entidade" no sistema.
+ - Preencha os campos de busca com as informações da entidade.
+ - Selecione o botão "Buscar".
+ - Selecione a entidade desejado.
+ - Modifique os campos para alteração.
+ - Selecione o botão "Atualizar".
 
 **Resultado esperado:** 
- - O Sistema Informar que os dados são inválidos 
+ - O sistema Informar que os dados são inválidos.
 
-**Resultado obtido:** 
+##### **Caso de teste 05:** 
 
 <table>
   <tr>
-    <th align="left">Id Cenário</th>
-    <td> 5 </td>
+    <th align="left">Caso de teste 05</th>
+    <td> 05 </td>
   </tr>
   <tr>
     <th align="left">Nome ao pesquisar a Entidade</th>
@@ -3082,7 +3222,7 @@ Print:
     <td> jkdhgk </td>
   </tr>
   <tr>
-    <th align="left">Resultado encontrado</th>
+    <th align="left">Resultado obtido</th>
     <td> Entidade alterada com sucesso</td>
   </tr>
   <tr>
@@ -3099,19 +3239,27 @@ Print:
 
 
 
-**Cenário de teste:** 6 (Inserir dados insuficientes pesquisando a Entidade)
+#### **Cenário de teste 6:** Inserir dados insuficientes pesquisando a Entidade
 
-**Descrição:** Inserir dados insuficientes ao atualizar uma Entidade pesquisando por ela
+**Descrição:** Inserir dados insuficientes ao atualizar uma Entidade pesquisando por ela.
+
+**Procedimentos:**
+ - Selecione a opção "Editar Entidade" no sistema.
+ - Preencha os campos de busca com as informações da entidade.
+ - Selecione o botão "Buscar".
+ - Selecione a entidade desejado.
+ - Modifique os campos para alteração.
+ - Selecione o botão "Atualizar".
 
 **Resultado esperado:** 
- - O Sistema Informar que os dados obrigatórios são insuficientes 
+ - O sistema Informar que os dados obrigatórios são insuficientes.
 
-**Resultado obtido:** 
+##### **Caso de teste 06:** 
 
 <table>
   <tr>
-    <th align="left">Id Cenário</th>
-    <td> 6 </td>
+    <th align="left">Caso de teste</th>
+    <td> 06 </td>
   </tr>
   <tr>
     <th align="left">Nome ao pesquisar a Entidade</th>
@@ -3158,7 +3306,7 @@ Print:
     <td> </td>
   </tr>
   <tr>
-    <th align="left">Resultado encontrado</th>
+    <th align="left">Resultado obtido</th>
     <td> Entidade alterada com sucesso</td>
   </tr>
   <tr>
@@ -3172,23 +3320,3 @@ Print:
 
 
 ![atualizar entidade dados insuficientes pesquisando](https://github.com/user-attachments/assets/c7c02fb2-f876-4dae-93e9-7d710cdcd333)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
