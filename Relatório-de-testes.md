@@ -3364,5 +3364,5 @@ Print:
 ![caixa-branca drawio (5)](https://github.com/user-attachments/assets/98d3f95f-aabc-45bd-a148-2c1583373555)
 
 
-Todos os grafos foram testatado diretamente ou induretamente junto com os testes de unidade
+Todos os grafos foram testatado diretamente ou induretamente junto com os testes unitários
 
