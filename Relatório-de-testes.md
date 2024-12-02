@@ -3424,5 +3424,5 @@ Caminho 2 : Mostrar no painel "Cadastrar Professor"
 
 
 ### Testes
- - Todos os grafos foram testatado diretamente ou indretamente junto com os testes unitários
+ - Todos os grafos foram testatado diretamente ou indiretamente junto com os testes unitários
 
