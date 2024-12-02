@@ -1,6 +1,8 @@
 # INTRODUÇÃO
 O objetivo deste documento é fornecer uma visão geral dos testes a serem realizados para cada caso de uso. São identificadas condições de teste a partir da especificação de caso de uso.
 
+# TESTES CAIXA-PRETA
+
 ## E1 - Adicionar Aluno
 
 ### Tabela de Cenários:
@@ -3320,3 +3322,47 @@ Print:
 
 
 ![atualizar entidade dados insuficientes pesquisando](https://github.com/user-attachments/assets/c7c02fb2-f876-4dae-93e9-7d710cdcd333)
+
+# TESTES CAIXA-BRANCA
+
+## Grafos de fluxos
+
+### Classe: MainAppView
+#### Método: searchAluno
+
+![caixa-branca drawio (1)](https://github.com/user-attachments/assets/5ec77784-cb1b-4e76-a0d8-b9fb082e89b5)
+
+
+
+
+
+
+### Classe: Aluno
+#### Método: equals
+
+![caixa-branca drawio (2)](https://github.com/user-attachments/assets/891eb358-53a1-4578-96a0-b69738b02bba)
+
+
+
+### Classe: MainAppView
+#### Método: alterarAlunoMenuItem
+
+![caixa-branca drawio (3)](https://github.com/user-attachments/assets/ba46bc54-c4e0-45c7-ac22-e25d02d72740)
+
+
+
+### Classe: ProfessorBuscarView
+#### Método: getRegistroFpij
+
+![caixa-branca drawio (4)](https://github.com/user-attachments/assets/ee57e972-aa82-493a-936a-b6e4817d6d49)
+
+
+
+### Classe: MainAppView
+#### Método: cadastrarProfessorMenuItem
+
+![caixa-branca drawio (5)](https://github.com/user-attachments/assets/98d3f95f-aabc-45bd-a148-2c1583373555)
+
+
+Todos os grafos foram testatado diretamente ou induretamente junto com os testes de unidade
+
