@@ -3323,25 +3323,42 @@ Print:
 
 ![atualizar entidade dados insuficientes pesquisando](https://github.com/user-attachments/assets/c7c02fb2-f876-4dae-93e9-7d710cdcd333)
 
+
 # TESTES CAIXA-BRANCA
 
 ## Grafos de fluxos
 
-### Classe: MainAppView
+### Classe: AppFacadeImpl
 #### Método: searchAluno
 
 ![caixa-branca drawio (1)](https://github.com/user-attachments/assets/5ec77784-cb1b-4e76-a0d8-b9fb082e89b5)
 
+### Caminhos
+| Caminhos |  |  |  |  |  |
+|--|--|--|--|--|--|
+| Caminho 1 | Nó 1 | Nó 2 | Nó 3 | Nó 4 | Nó 2.1 |
+| Caminho 2 | Nó 1 | Nó 2 | Nó 5 | Nó 6 | Nó 2.1 |
 
+#### Resultados esperados:
+Caminho 1 : Mostrar a lista de aluno
 
-
-
+Caminho 2 : Mostrar excessão
 
 ### Classe: Aluno
 #### Método: equals
 
 ![caixa-branca drawio (2)](https://github.com/user-attachments/assets/891eb358-53a1-4578-96a0-b69738b02bba)
 
+### Caminhos
+| Caminhos |  |  |  |  |
+|--|--|--|--|--|
+| Caminho 1 | Nó 1 | Nó 2 | Nó 3 | Nó 5 |
+| Caminho 2 | Nó 1 | Nó 2 | Nó 4 | Nó 5 |
+
+#### Resultados esperados:
+Caminho 1 : A comparação retorna o Id do filiado
+
+Caminho 2 : A comparação retorna false
 
 
 ### Classe: MainAppView
@@ -3349,14 +3366,41 @@ Print:
 
 ![caixa-branca drawio (3)](https://github.com/user-attachments/assets/ba46bc54-c4e0-45c7-ac22-e25d02d72740)
 
+### Caminhos
+| Caminhos |  |  |  |  | | | |
+|--|--|--|--|--|--|--|--|
+| Caminho 1 | Nó 1 | Nó 2 | Nó 3 | Nó 4 | Nó 3.1 | Nó 2.1 | Nó 7 |
+| Caminho 2 | Nó 1 | Nó 2 | Nó 3 | Nó 5 | Nó 3.1 | Nó 2.1 | Nó 7 |
+| Caminho 3 | Nó 1 | Nó 2 | Nó 6 | Nó 2.1 | Nó 7 |  |  |
 
+
+#### Resultados esperados:
+Caminho 1 : Mostar no painel "Alterar Aluno"
+
+Caminho 2 : Não mostar no painel "Alterar Aluno"
+
+Caminho 3 : Mostar e excessão
 
 ### Classe: ProfessorBuscarView
 #### Método: getRegistroFpij
 
 ![caixa-branca drawio (4)](https://github.com/user-attachments/assets/ee57e972-aa82-493a-936a-b6e4817d6d49)
 
+### Caminhos
+| Caminhos |  |  |  |  | | | |
+|--|--|--|--|--|--|--|--|
+| Caminho 1 | Nó 1 | Nó 2 | Nó 3 | Nó 2.1 | Nó 7 |  |  |
+| Caminho 2 | Nó 1 | Nó 2 | Nó 4 | Nó 5 | Nó 4.1 | Nó 2.1 | Nó 7 |
+| Caminho 3 | Nó 1 | Nó 2 | Nó 4 | Nó 6 | Nó 4.1 | Nó 2.1 | Nó 7 |
 
+
+
+#### Resultados esperados:
+Caminho 1 : Retornar null
+
+Caminho 2 : Retornar o registro FPIJ do professor
+
+Caminho 3 : Mostar a mensagem "Digite um número de registro válido!" e retornar null
 
 ### Classe: MainAppView
 #### Método: cadastrarProfessorMenuItem
@@ -3364,5 +3408,21 @@ Print:
 ![caixa-branca drawio (5)](https://github.com/user-attachments/assets/98d3f95f-aabc-45bd-a148-2c1583373555)
 
 
-Todos os grafos foram testatado diretamente ou induretamente junto com os testes unitários
+### Caminhos
+| Caminhos |  |  |  | |
+|--|--|--|--|--|
+| Caminho 1 | Nó 1 | Nó 2 | Nó 3 | Nó 2.1 |
+| Caminho 2 | Nó 1 | Nó 2 | Nó 4 | Nó 2.1 |
+
+
+
+
+#### Resultados esperados:
+Caminho 1 : Ele abre a janela para buscar o professor
+
+Caminho 2 : Mostrar no painel "Cadastrar Professor"
+
+
+###Testes
+ - Todos os grafos foram testatado diretamente ou induretamente junto com os testes unitários
 
